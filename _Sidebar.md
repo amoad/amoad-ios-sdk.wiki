@@ -1,10 +1,10 @@
-1. インタースティシャル広告
- 1. iOS
-  1. [概要](https://github.com/amoad/amoad-ios-sdk/wiki/Interstitial)
-  2. [コーディングガイド](https://github.com/amoad/amoad-ios-sdk/wiki/InterstitialCodingGuide)
- 2. Unity
-  1. [概要](https://github.com/amoad/amoad-ios-sdk/wiki/Interstitial)
-  2. [コーディングガイド](https://github.com/amoad/amoad-ios-sdk/wiki/InterstitialCodingGuide)
- 3. Cocos2d-x
-  1. [概要](https://github.com/amoad/amoad-ios-sdk/wiki/Interstitial)
-  2. [コーディングガイド](https://github.com/amoad/amoad-ios-sdk/wiki/InterstitialCodingGuide)
+# インタースティシャル広告
+1. iOS
+ - [概要](https://github.com/amoad/amoad-ios-sdk/wiki/Interstitial)
+ - [コーディングガイド](https://github.com/amoad/amoad-ios-sdk/wiki/InterstitialCodingGuide)
+2. Unity
+ - [概要](https://github.com/amoad/amoad-ios-sdk/wiki/Interstitial)
+ - [コーディングガイド](https://github.com/amoad/amoad-ios-sdk/wiki/InterstitialCodingGuide)
+3. Cocos2d-x
+ - [概要](https://github.com/amoad/amoad-ios-sdk/wiki/Interstitial)
+ - [コーディングガイド](https://github.com/amoad/amoad-ios-sdk/wiki/InterstitialCodingGuide)
