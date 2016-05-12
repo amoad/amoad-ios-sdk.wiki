@@ -11,7 +11,7 @@ AMoAdネットワークのレクタングル広告（300x250）をカスタマ�
 [horizontal]
 image:Images/InterstitialPortrait.jpg[
 "インタースティシャル広告 実装例1", width=200px
-]&nbsp;&nbsp;&nbsp;&nbsp;
+]&nbsp;&nbsp;
 image:Images/InterstitialPortraitDialog.jpg[
 "インタースティシャル広告 実装例2", width=200px
 ]
@@ -72,13 +72,13 @@ NOTE: サイズは画面横幅を320pxとしたときの数値です。レスポ
 [horizontal]
 image:Images/cases/InterstitialCase01.jpg[
 "インタースティシャル広告 カスタマイズ事例1", width=200px
-]&nbsp;&nbsp;&nbsp;&nbsp;
+]&nbsp;&nbsp;
 image:Images/cases/InterstitialCase02.jpg[
 "インタースティシャル広告 カスタマイズ事例2", width=200px
-]&nbsp;&nbsp;&nbsp;&nbsp;
+]&nbsp;&nbsp;
 image:Images/cases/InterstitialCase03.jpg[
 "インタースティシャル広告 カスタマイズ事例3", width=200px
-]&nbsp;&nbsp;&nbsp;&nbsp;
+]&nbsp;&nbsp;
 image:Images/cases/InterstitialCase04.jpg[
 "インタースティシャル広告 カスタマイズ事例4", width=200px
 ]
