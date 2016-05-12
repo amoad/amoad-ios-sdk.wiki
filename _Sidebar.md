@@ -1,4 +1,3 @@
-# AMoAd SDK Guide for iOS
 ## ディスプレイ広告
 ### インタースティシャル広告
 1. iOS
