@@ -2,18 +2,18 @@
 :toc-title: 目次
 :toclevels: 4
 
-= インタースティシャル（全画面）広告
+= インタースティシャル広告
 
-== インタースティシャル（全画面）広告とは
+== インタースティシャル広告とは
 AMoAdネットワークのレクタングル広告（300x250）をカスタマイズ可能なパネルに乗せて全画面表示させる機能です。
 
-.インタースティシャル（全画面）広告 実装例
+.インタースティシャル広告 実装例
 [horizontal]
 image:Images/InterstitialPortrait.jpg[
-"インタースティシャル（全画面）広告 実装例1", width=200px
+"インタースティシャル広告 実装例1", width=200px
 ]&nbsp;&nbsp;&nbsp;&nbsp;
 image:Images/InterstitialPortraitDialog.jpg[
-"インタースティシャル（全画面）広告 実装例2", width=200px
+"インタースティシャル広告 実装例2", width=200px
 ]
 
 == 仕様
@@ -29,7 +29,7 @@ image:Images/InterstitialPortraitDialog.jpg[
 NOTE: デベロッパは広告がクリックされたか、閉じるボタンを押されたかをコールバックにより
 知ることができます（Unityプラグイン、Cocos2d-xモジュールはコールバックに対応していません）。
 
-NOTE: 広告取得エラーの場合、インタースティシャル（全画面）広告は表示されません。
+NOTE: 広告取得エラーの場合、インタースティシャル広告は表示されません。
 
 == 対象プラグイン
 
@@ -55,30 +55,30 @@ SDKの導入については、こちら（link:../Install/Install.asciidoc[iOS�
 
 .縦画面
 image:Images/InterstitialSpecPortrait.png[
-"インタースティシャル（全画面）広告 仕様1", width=360px
+"インタースティシャル広告 仕様1", width=360px
 ]
 
 .横画面
 image:Images/InterstitialSpecLandscape.png[
-"インタースティシャル（全画面）広告 仕様2", width=540px
+"インタースティシャル広告 仕様2", width=540px
 ]
 
 NOTE: サイズは画面横幅を320pxとしたときの数値です。レスポンシブオプションを指定した場合、
-インタースティシャル（全画面）広告は端末の画面サイズにより拡大されます。
+インタースティシャル広告は端末の画面サイズにより拡大されます。
 
 === 導入事例
 
-.インタースティシャル（全画面）広告 カスタマイズ事例
+.インタースティシャル広告 カスタマイズ事例
 [horizontal]
 image:Images/cases/InterstitialCase01.jpg[
-"インタースティシャル（全画面）広告 カスタマイズ事例1", width=200px
+"インタースティシャル広告 カスタマイズ事例1", width=200px
 ]&nbsp;&nbsp;&nbsp;&nbsp;
 image:Images/cases/InterstitialCase02.jpg[
-"インタースティシャル（全画面）広告 カスタマイズ事例2", width=200px
+"インタースティシャル広告 カスタマイズ事例2", width=200px
 ]&nbsp;&nbsp;&nbsp;&nbsp;
 image:Images/cases/InterstitialCase03.jpg[
-"インタースティシャル（全画面）広告 カスタマイズ事例3", width=200px
+"インタースティシャル広告 カスタマイズ事例3", width=200px
 ]&nbsp;&nbsp;&nbsp;&nbsp;
 image:Images/cases/InterstitialCase04.jpg[
-"インタースティシャル（全画面）広告 カスタマイズ事例4", width=200px
+"インタースティシャル広告 カスタマイズ事例4", width=200px
 ]
