@@ -11,7 +11,7 @@ AMoAdネットワークのレクタングル広告（300x250）をカスタマ�
 [horizontal]
 image:Images/InterstitialPortrait.jpg[
 "インタースティシャル広告 実装例1", width=200px
-]&nbsp;&nbsp;&nbsp;&nbsp;
+]&nbsp;&nbsp;
 image:Images/InterstitialPortraitDialog.jpg[
 "インタースティシャル広告 実装例2", width=200px
 ]
@@ -26,8 +26,12 @@ image:Images/InterstitialPortraitDialog.jpg[
 閉じるボタン::
 広告のランディングページへ遷移せず、全画面モードを解除します。
 
-NOTE: デベロッパは広告がクリックされたか、閉じるボタンを押されたかをコールバックにより
-知ることができます（Unityプラグイン、Cocos2d-xモジュールはコールバックに対応していません）。
+NOTE: デベロッパは広告がクリックされたか、
+閉じるボタンを押されたかをコールバックにより
+知ることができます
+（Unityプラグイン、
+Cocos2d-xモジュールは
+コールバックに対応していません）。
 
 NOTE: 広告取得エラーの場合、インタースティシャル広告は表示されません。
 
@@ -36,15 +40,14 @@ NOTE: 広告取得エラーの場合、インタースティシャル広告は�
 [options="header"]
 |===
 |プラグイン |対応状況 |マニュアル |サンプルコード
-|なし（link:../Display/Guide.asciidoc[AMoAd SDK]のみ） |対応済み |link:../Display/Interstitial.asciidoc[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/DisplayInterstitial/[あり]
+|なし（AMoAd SDK） |対応済み |link:../Display/InterstitialCodingGuide[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/DisplayInterstitial/[あり]
 |link:../UnityPlugin/Guide.asciidoc[Unityプラグイン] |対応済み |link:../UnityPlugin/Interstitial.asciidoc[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/UnityPlugin/[あり]
 |link:../Cocos2dxModule/Guide.asciidoc[Cocos2d-xモジュール] |対応済み |link:../Cocos2dxModule/Interstitial.asciidoc[あり] |なし（担当営業までお問合せください）
 |AdMobメディエーション アダプタ |未対応（開発中） |- |-
 |===
 
 NOTE: 広告の表示には、AMoAd SDKが必要です。 +
-SDKの導入については、こちら（link:../Install/Install.asciidoc[iOS版]
-/link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[Android版]）をご参照ください。
+SDKの導入については、link:Install[インストールガイド]をご参照ください。
 
 == カスタマイズ
 パネル、リンクボタン、閉じるボタンの画像を自由にカスタマイズすることができます。
@@ -72,13 +75,13 @@ NOTE: サイズは画面横幅を320pxとしたときの数値です。レスポ
 [horizontal]
 image:Images/cases/InterstitialCase01.jpg[
 "インタースティシャル広告 カスタマイズ事例1", width=200px
-]&nbsp;&nbsp;&nbsp;&nbsp;
+]&nbsp;&nbsp;
 image:Images/cases/InterstitialCase02.jpg[
 "インタースティシャル広告 カスタマイズ事例2", width=200px
-]&nbsp;&nbsp;&nbsp;&nbsp;
+]&nbsp;&nbsp;
 image:Images/cases/InterstitialCase03.jpg[
 "インタースティシャル広告 カスタマイズ事例3", width=200px
-]&nbsp;&nbsp;&nbsp;&nbsp;
+]&nbsp;&nbsp;
 image:Images/cases/InterstitialCase04.jpg[
 "インタースティシャル広告 カスタマイズ事例4", width=200px
 ]
