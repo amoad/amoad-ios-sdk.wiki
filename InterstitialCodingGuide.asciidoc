@@ -12,11 +12,14 @@
 === コーディングの流れ
 
 . 管理画面から発行されるsidを指定してモジュールを登録します。 +
-`[AMoAdInterstitial registerAdWithSid:kSid];`
+```objc
+[AMoAdInterstitial registerAdWithSid:kSid];
+```
 . パネル画像をUIImageオブジェクトで設定します（縦・横、必要なほうを設定します）。 +
-`[AMoAdInterstitial setPortraitPanelWithSid:kSid image:panelImage];` +
-
-`[AMoAdInterstitial setLandscapePanelWithSid:kSid image:panelImage];` + 
+```objc
+[AMoAdInterstitial setPortraitPanelWithSid:kSid image:panelImage];
+[AMoAdInterstitial setLandscapePanelWithSid:kSid image:panelImage];
+```
 . 広告面をクリックできるかどうかを設定する：デフォルトはYES +
 `[AMoAdInterstitial setDisplayWithSid:kSid clickable:NO];`
 . 確認ダイアログを表示するかどうかを設定する：デフォルトはYES +
