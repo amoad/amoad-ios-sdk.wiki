@@ -91,7 +91,7 @@ TIP: リンクボタン、閉じるボタンが押された時は自動的に閉
 == サンプルアプリケーションの使用方法
 === AMoAdUnityPluginInterstitialSample
 
-link:https://github.com/amoad/amoad-ios-sdk/blob/master/Samples/UnityPlugin/AMoAdUnityPluginInterstitialSample[サンプルコード]
+link:https://github.com/amoad/amoad-ios-sdk/blob/master/Samples/UnityPlugin/[サンプルコード]
 
 .AMoAdUnityPluginInterstitialSample.cs
 [source,csharp]
@@ -114,4 +114,4 @@ public class AMoAdUnityPluginInterstitialSample : MonoBehaviour {
 
 . AMoAdUnityPluginInterstitialSample.csのSIDに管理画面から発行されるsidを入力してください
 . パネル画像を変えたいときはSetInterstitialPanel()メソッドのimageNameを変更してください
-. link:Guide.asciidoc[導入ガイド]の手順に従いプラグイン、SDKの導入、ビルドを行ってください
+. link:UnityInstall[導入ガイド]の手順に従いプラグイン、SDKの導入、ビルドを行ってください
