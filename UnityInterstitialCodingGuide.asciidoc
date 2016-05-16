@@ -13,13 +13,32 @@
 
 	AMoAdUnityPlugin.RegisterInterstitialAd (sid);
 
-. パネル画像をファイル名で設定します。 +
+. パネル画像をファイル名で設定します（縦・横、必要なほうを設定します）。 +
 
-	AMoAdUnityPlugin.SetInterstitialPanel (sid, imageName);
+	AMoAdUnityPlugin.SetInterstitialPortraitPanel (sid, imageName);
+	AMoAdUnityPlugin.SetInterstitialLandscapePanel (sid, imageName);
 
-. ボタン押下時など広告の表示を開始したいタイミングで、ShowInterstitialAd()メソッドを呼び出します。 +
+. 広告面をクリックできるかどうかを設定する：デフォルトはYES +
+
+	AMoAdUnityPlugin.setDisplayWithSid (sid, clickable);
+
+. 確認ダイアログを表示するかどうかを設定する：デフォルトはYES +
+
+	AMoAdUnityPlugin.setDialogWithSid (sid, shown);
+
+. 広告表示後、自動でリロードするかどうかを設定する：デフォルトはYES +
+NOを指定した場合、毎回、ロードする必要があります。 + 
+
+	AMoAdUnityPlugin.setAutoReloadWithSid (sid, autoReload);
+
+. 広告のロードを行う。 +
+
+	AMoAdUnityPlugin.loadAdWithSid (sid, completion);
+
+. ボタン押下時など広告の表示を開始したいタイミングで、以下のメソッドを呼び出します。 +
 
 	AMoAdUnityPlugin.ShowInterstitialAd (sid);
+
 
 TIP: パネル以外の画像を標準画像から変える場合は、担当営業までお問合せください
 
