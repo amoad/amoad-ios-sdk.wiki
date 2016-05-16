@@ -71,6 +71,32 @@ sidを指定してパネル画像を設定します。
 |imageName |string 2+|パネルに使用する画像ファイル名
 |===
 
+==== AMoAdCocos2dxModule::setInterstitialAutoReload()
+自動リロードフラグを設定する。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|autoReload |bool 2+|自動リロードをするかどうか
+|===
+
+==== AMoAdCocos2dxModule::loadInterstitialAd()
+広告をロードする。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|===
+
+==== AMoAdCocos2dxModule::isLoadedInterstitialAd()
+広告がロードれているかどうかを判定する。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|戻り値 |bool 2+|広告がロードれているかどうか
+|===
+
 ==== AMoAdCocos2dxModule::showInterstitialAd()
 sidを指定して広告の表示を行います。
 [options="header"]
