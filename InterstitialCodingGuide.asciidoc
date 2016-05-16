@@ -15,6 +15,7 @@
 `[AMoAdInterstitial registerAdWithSid:kSid];`
 . パネル画像をUIImageオブジェクトで設定します（縦・横、必要なほうを設定します）。 +
 `[AMoAdInterstitial setPortraitPanelWithSid:kSid image:panelImage];` +
+
 `[AMoAdInterstitial setLandscapePanelWithSid:kSid image:panelImage];`
 . 広告面をクリックできるかどうかを設定する：デフォルトはYES +
 `[AMoAdInterstitial setDisplayWithSid:kSid clickable:NO];`
