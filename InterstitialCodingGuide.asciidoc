@@ -11,7 +11,7 @@ NOTE: SDKのインストールについてはlink:Install[こちら]をご参照
 
 NOTE: モジュールのダウンロードはこちら（link:https://github.com/amoad/amoad-ios-sdk/releases/latest[安定版]/link:https://github.com/amoad/amoad-ios-sdk/releases#[最新版]）からお願いします。
 
-NOTE: サンプルコードがlink:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/DisplayInterstitialにありますので、管理画面から取得したsidを入力して動かしてください。
+NOTE: サンプルコードがlink:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/DisplayInterstitial[こちら]にありますので、管理画面から取得したsidを入力して動かしてください。
 
 :numbered:
 :sectnums:
