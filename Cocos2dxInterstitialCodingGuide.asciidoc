@@ -21,7 +21,9 @@
 
 	AMoAdCocos2dxModule::showInterstitialAd (sid);
 
-TIP: パネル以外の画像を標準画像から変える場合は、担当営業までお問合せください
+TIP: パネル以外の画像も設定できます。以下を参照してください。
+画像のサイズについては、
+link:Interstitial[こちら]をご参照ください。
 
 === スクリプト例
 
