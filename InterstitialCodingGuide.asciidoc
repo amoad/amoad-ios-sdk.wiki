@@ -22,7 +22,7 @@
 `[AMoAdInterstitial setDialogWithSid:kSid shown:NO];`
 . 広告表示後、自動でリロードするかどうかを設定する：デフォルトはYES +
 NOを指定した場合、毎回、ロードする必要があります。
-`[AMoAdInterstitial setAutoLoadWithSid:kSid autoReload:NO];`
+`[AMoAdInterstitial setAutoReloadWithSid:kSid autoReload:NO];`
 . 広告のロードを行う。 +
 `[AMoAdInterstitial loadAdWithSid:kSid completion:completion];`
 . 広告を表示したいタイミングで、以下のメソッドを呼び出します。 +
