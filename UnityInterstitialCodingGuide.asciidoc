@@ -52,15 +52,26 @@ link:Interstitial[こちら]をご参照ください。
 public class AMoAdUnityPluginInterstitialSample : MonoBehaviour {
 
   private static string SID = "管理画面から発行されるsidを設定してください";
-  private static string PANEL_IMAGE_NAME = "パネルに使用する画像ファイル名";
+  private static string PORTRAIT_IMAGE_NAME = "パネルに使用する画像ファイル名";
+  private static string LANDSCAPE_IMAGE_NAME = "パネルに使用する画像ファイル名";
 
   void Awake () {
     //広告準備
     AMoAdUnityPlugin.RegisterInterstitialAd (sid:SID);
-    AMoAdUnityPlugin.SetInterstitialPanel (sid:SID, imageName:PANEL_IMAGE_NAME);
+    AMoAdUnityPlugin.SetInterstitialPortraitPanel (sid:SID, imageName:PORTRAIT_IMAGE_NAME);
+    AMoAdUnityPlugin.SetInterstitialLandscapePanel (sid:SID, imageName:LANDSCAPE_IMAGE_NAME);
+    //AMoAdUnityPlugin.SetInterstitialDisplayClickable (sid:SID, clickable:false);
+    //AMoAdUnityPlugin.SetInterstitialDialogShown (sid:SID, shown:false);
+    //AMoAdUnityPlugin.SetInterstitialAutoReload (sid:SID, autoReload:false);
+    AMoAdUnityPlugin.LoadInterstitialAd (sid:SID);
+  }
 
-    //広告表示
-    AMoAdUnityPlugin.ShowInterstitialAd (SID);
+  void OnButtonClicked() {
+    //広告読み込み完了をチェックする
+    if (AMoAdUnityPlugin.IsLoadedInterstitialAd (SID)) {
+      //広告表示
+      AMoAdUnityPlugin.ShowInterstitialAd (SID);
+    }
   }
 }
 ----
