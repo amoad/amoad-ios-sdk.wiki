@@ -5,8 +5,6 @@
 
 = AMoAd Unity Plugin {version} Guide
 
-toc::[]
-
 :numbered:
 :sectnums:
 
