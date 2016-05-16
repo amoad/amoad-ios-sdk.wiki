@@ -40,7 +40,9 @@ NOを指定した場合、毎回、ロードする必要があります。 +
 	AMoAdUnityPlugin.ShowInterstitialAd (sid);
 
 
-TIP: パネル以外の画像を標準画像から変える場合は、担当営業までお問合せください
+TIP: パネル以外の画像も設定できます。以下を参照してください。
+画像のサイズについては、
+link:Interstitial[こちら]をご参照ください。
 
 === スクリプト例
 
@@ -79,6 +81,33 @@ sidを指定してパネル画像を設定します。
 |パラメタ名 |Type 2+|Value
 |sid |string 2+|管理画面から発行されるsidを設定してください
 |imageName |string 2+|パネルに使用する画像ファイル名
+|===
+
+
+==== AMoAdUnityPlugin.SetInterstitialAutoReload()
+自動リロードフラグを設定する。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|autoReload |boolean 2+|自動リロードをするかどうか(default:true)
+|===
+
+==== AMoAdUnityPlugin.LoadInterstitialAd()
+広告をロードする。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|===
+
+==== AMoAdUnityPlugin.IsLoadedInterstitialAd()
+広告がロードされているかどうかを判定する。
+[options="header"]
+|===
+|パラメタ名 |Type 2+|Value
+|sid |string 2+|管理画面から発行されるsidを設定してください
+|戻り値 |bool 2+|広告がロードされているかどうか
 |===
 
 ==== AMoAdUnityPlugin.ShowInterstitialAd()
