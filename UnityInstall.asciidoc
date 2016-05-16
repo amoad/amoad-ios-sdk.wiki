@@ -1,9 +1,8 @@
-:Version: 1.0.2
 :toc: macro
 :toc-title: 目次
 :toclevels: 4
 
-= AMoAd Unity Plugin {version} Guide
+= Unity Plugin 導入ガイド
 
 :numbered:
 :sectnums:
@@ -80,8 +79,7 @@ Android版プラグインブリッジの実装
 
 == ビルド、環境設定
 
-=== iOS
-==== Unity
+=== Unity
 通常の手順にてUnityのBuildを行い、Xcodeプロジェクトを生成してください。その後、AMoAd SDKを導入します。
 
 image:Images/U6_1_1.png[
@@ -92,7 +90,7 @@ NOTE: Bundle Identifierを指定してください。
 image:Images/U3_1_1_T.png[
 "Importing package", width=200px]
 
-==== Xcode
+=== Xcode
 AMoAd SDKの導入につきまして、簡単に説明すると以下のとおりです。
 
 . Modulesフォルダ以下のファイルをすべてドラッグ＆ドロップする
@@ -102,27 +100,4 @@ AMoAd SDKの導入につきまして、簡単に説明すると以下のとお�
 
 TIP: AMoAd SDK for iOSの導入について詳しくは、
 link:Install[インストールガイド]を
-ご参照ください。
-
-=== Android
-==== Unity
-通常の手順にてUnityのBuildを行ってください。出力されたフォルダをEclipseなどでインポートしてください。その後、AMoAd SDKを導入します。
-
-image:Images/U6_2_1.png[
-"Android", width=600]
-
-==== Eclipse
-AMoAd SDK for Androidの導入手順は以下のとおりです。
-
-. Google Play Servicesを追加する
-. AMoAd.jarをlibsフォルダにコピーする
-. AndroidManifest.xml に以下を追記する
-.. `<uses-permission android:name="android.permission.INTERNET"/>`
-.. `<meta-data` +
-`android:name="com.google.android.gms.version"` +
-`android:value="@integer/google_play_services_version" />`
-. res/drawableの適切な場所に、初期表示画像ファイルを追加する
-
-TIP: AMoAd SDK for Androidの導入について詳しくは、
-link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[インストールガイド]を
 ご参照ください。
