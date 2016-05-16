@@ -1,19 +1,6 @@
-:Version: 1.0.2
 :toc: macro
-:toc-title: 目次
-:toclevels: 4
 
-= インタースティシャル（全画面）広告ガイド AMoAd Unity Plugin {version} Guide
-
-NOTE: インタースティシャル広告の概要については、link:Interstitial[こちら]をご参照ください。
-
-NOTE: SDKのインストールについてはこちら（link:Install[iOS版]/link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[Android版]）をご参照ください。
-
-NOTE: Unityプラグインのインストールについてはlink:UnityInstall[こちら]をご参照ください。
-
-NOTE: ダウンロードはこちら（link:https://github.com/amoad/amoad-ios-sdk/releases/latest[安定版]/link:https://github.com/amoad/amoad-ios-sdk/releases#[最新版]）からお願いします。
-
-NOTE: サンプルコードが/Samples/UnityPlugin/にありますので、管理画面から取得したsidを入力して動かしてください。
+= インタースティシャル広告 実装ガイド for Unity Plugin
 
 :numbered:
 :sectnums:
@@ -87,31 +74,3 @@ sidを指定して広告を閉じます。
 |===
 
 TIP: リンクボタン、閉じるボタンが押された時は自動的に閉じるので、このメソッドを呼び出す必要はありません。
-
-== サンプルアプリケーションの使用方法
-=== AMoAdUnityPluginInterstitialSample
-
-link:https://github.com/amoad/amoad-ios-sdk/blob/master/Samples/UnityPlugin/[サンプルコード]
-
-.AMoAdUnityPluginInterstitialSample.cs
-[source,csharp]
-----
-public class AMoAdUnityPluginInterstitialSample : MonoBehaviour {
-
-  private static string SID = "管理画面から発行されるsidを設定してください";
-  private static string PANEL_IMAGE_NAME = "パネルに使用する画像ファイル名";
-
-  void Awake () {
-    //広告準備
-    AMoAdUnityPlugin.RegisterInterstitialAd (sid:SID);
-    AMoAdUnityPlugin.SetInterstitialPanel (sid:SID, imageName:PANEL_IMAGE_NAME);
-
-    //広告表示
-    AMoAdUnityPlugin.ShowInterstitialAd (SID);
-  }
-}
-----
-
-. AMoAdUnityPluginInterstitialSample.csのSIDに管理画面から発行されるsidを入力してください
-. パネル画像を変えたいときはSetInterstitialPanel()メソッドのimageNameを変更してください
-. link:UnityInstall[導入ガイド]の手順に従いプラグイン、SDKの導入、ビルドを行ってください
