@@ -1,19 +1,6 @@
-:Version: 1.0.1
 :toc: macro
-:toc-title: 目次
-:toclevels: 4
 
-= インタースティシャル（全画面）広告ガイド AMoAd Cocos2dx Module {version} Guide
-
-NOTE: インタースティシャル広告の概要については、link:../Interstitial/Guide.asciidoc[こちら]をご参照ください。
-
-NOTE: SDKのインストールについてはこちら（link:../Install/Install.asciidoc[iOS版]/link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[Android版]）をご参照ください。
-
-NOTE: Cocos2d-xモジュールのインストールについてはlink:Guide.asciidoc[こちら]をご参照ください。
-
-NOTE: ダウンロードはこちら（link:https://github.com/amoad/amoad-ios-sdk/releases/latest[安定版]/link:https://github.com/amoad/amoad-ios-sdk/releases#[最新版]）からお願いします。
-
-toc::[]
+= インタースティシャル広告 導入ガイド for Cocos2d-x Module
 
 :numbered:
 :sectnums:
@@ -23,11 +10,16 @@ toc::[]
 === スクリプトの流れ
 
 . 管理画面から発行されるsidを指定してregisterInterstitialAd()メソッドでモジュールを登録します。 +
-`AMoAdCocos2dxModule::registerInterstitialAd (sid);`
+
+	AMoAdCocos2dxModule::registerInterstitialAd (sid);
+
 . パネル画像をファイル名で設定します。 +
-`AMoAdCocos2dxModule::setInterstitialPanel (sid, imageName);`
+
+	AMoAdCocos2dxModule::setInterstitialPanel (sid, imageName);
+
 . ボタン押下時など広告の表示を開始したいタイミングで、showInterstitialAd()メソッドを呼び出します。 +
-`AMoAdCocos2dxModule::showInterstitialAd (sid);`
+
+	AMoAdCocos2dxModule::showInterstitialAd (sid);
 
 TIP: パネル以外の画像を標準画像から変える場合は、担当営業までお問合せください
 
