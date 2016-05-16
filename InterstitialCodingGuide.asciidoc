@@ -11,43 +11,36 @@
 
 === コーディングの流れ
 
-. 管理画面から発行されるsidを指定してモジュールを登録します。 +
-[source,objc]
-----
-[AMoAdInterstitial registerAdWithSid:kSid];
-----
-. パネル画像をUIImageオブジェクトで設定します（縦・横、必要なほうを設定します）。 +
-[source,objc]
-----
-[AMoAdInterstitial setPortraitPanelWithSid:kSid image:panelImage];
-[AMoAdInterstitial setLandscapePanelWithSid:kSid image:panelImage];
-----
+. 管理画面から発行されるsidを指定してモジュールを登録します。 + 
+
+	[AMoAdInterstitial registerAdWithSid:kSid];
+
+. パネル画像をUIImageオブジェクトで設定します（縦・横、必要なほうを設定します）。 + 
+
+	[AMoAdInterstitial setPortraitPanelWithSid:kSid image:panelImage];
+	[AMoAdInterstitial setLandscapePanelWithSid:kSid image:panelImage];
+
 . 広告面をクリックできるかどうかを設定する：デフォルトはYES +
-[source,objc]
-----
-[AMoAdInterstitial setDisplayWithSid:kSid clickable:NO];
-----
+
+	[AMoAdInterstitial setDisplayWithSid:kSid clickable:NO];
+
 . 確認ダイアログを表示するかどうかを設定する：デフォルトはYES +
-[source,objc]
-----
-[AMoAdInterstitial setDialogWithSid:kSid shown:NO];
-----
+
+	[AMoAdInterstitial setDialogWithSid:kSid shown:NO];
+
 . 広告表示後、自動でリロードするかどうかを設定する：デフォルトはYES +
-NOを指定した場合、毎回、ロードする必要があります。
-[source,objc]
-----
-[AMoAdInterstitial setAutoReloadWithSid:kSid autoReload:NO];
-----
+NOを指定した場合、毎回、ロードする必要があります。 + 
+
+	[AMoAdInterstitial setAutoReloadWithSid:kSid autoReload:NO];
+
 . 広告のロードを行う。 +
-[source,objc]
-----
-[AMoAdInterstitial loadAdWithSid:kSid completion:completion];
-----
+
+	[AMoAdInterstitial loadAdWithSid:kSid completion:completion];
+
 . 広告を表示したいタイミングで、以下のメソッドを呼び出します。 +
-[source,objc]
-----
-[AMoAdInterstitial showAdWithSid:kSid completion:completion];
-----
+
+	[AMoAdInterstitial showAdWithSid:kSid completion:completion];
+
 
 TIP: パネル以外の画像も設定できます。以下を参照してください。
 画像のサイズについては、
