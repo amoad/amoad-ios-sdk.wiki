@@ -1,17 +1,8 @@
-:Version: 4.4.0
 :toc: macro
 :toc-title: 目次
 :toclevels: 4
 
-= インタースティシャル（全画面）広告ガイド AMoAd SDK {version} Guide for iOS
-
-NOTE: インタースティシャル広告の概要については、link:Interstitial[こちら]をご参照ください。
-
-NOTE: SDKのインストールについてはlink:Install[こちら]をご参照ください。
-
-NOTE: モジュールのダウンロードはこちら（link:https://github.com/amoad/amoad-ios-sdk/releases/latest[安定版]/link:https://github.com/amoad/amoad-ios-sdk/releases#[最新版]）からお願いします。
-
-NOTE: サンプルコードがlink:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/DisplayInterstitial[こちら]にありますので、管理画面から取得したsidを入力して動かしてください。
+= インタースティシャル広告 実装ガイド for iOS
 
 :numbered:
 :sectnums:
