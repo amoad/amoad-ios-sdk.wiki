@@ -20,8 +20,8 @@ TIP: 広告の表示には別途、AMoAd SDKが必要です。
 [options="header"]
 |===
 |サービス |種類 |サイズ
-|link:Display.asciidoc[バナー広告] |画像、HTML |320×50、320×100、300×250、728×90
-|link:Interstitial.asciidoc[インタースティシャル（全画面）広告] |画像 |300x250
+|link:https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/Display/Guide.asciidoc[バナー広告] |画像、HTML |320×50、320×100、300×250、728×90
+|link:Interstitial[インタースティシャル（全画面）広告] |画像 |300x250
 |ネイティブ広告 |未対応 |未対応
 |===
 
@@ -101,7 +101,7 @@ AMoAd SDKの導入につきまして、簡単に説明すると以下のとお�
 . 初期表示画像ファイルをプロジェクトに追加する
 
 TIP: AMoAd SDK for iOSの導入について詳しくは、
-link:https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/Install/Install.asciidoc[インストールガイド]を
+link:Install[インストールガイド]を
 ご参照ください。
 
 === Android
