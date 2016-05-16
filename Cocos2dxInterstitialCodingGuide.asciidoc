@@ -31,24 +31,26 @@ link:Interstitial[こちら]をご参照ください。
 [source,cpp]
 ----
 static const char* SID = "管理画面から発行されるsidを設定してください";
-----
 
-.インタースティシャル（全画面）広告を登録する
-[source,cpp]
-----
-AMoAdCocos2dxModule::registerInterstitialAd(SID);
-----
+bool HelloWorld::init()
+{
+  AMoAdCocos2dxModule::registerInterstitialAd(SID);
+  //AMoAdCocos2dxModule::setInterstitialPortraitPanel (sid, "縦画面のパネルに使用する画像ファイル名");
+  //AMoAdCocos2dxModule::setInterstitialLandscapePanel (sid, "横画面のパネルに使用する画像ファイル名");
+  //AMoAdCocos2dxModule::setInterstitialDisplayClickable (sid, clickable);
+  //AMoAdCocos2dxModule::setInterstitialDialogShown (sid, shown);
+  //AMoAdCocos2dxModule::setInterstitialAutoReload(AD_SID, false);
+  AMoAdCocos2dxModule::loadInterstitialAd (sid);
+}
 
-.パネル画像をファイル名で指定する
-[source,cpp]
-----
-AMoAdCocos2dxModule::setInterstitialPanel(SID, "パネルに使用する画像ファイル名");
-----
-
-.インタースティシャル（全画面）広告を表示する
-[source,cpp]
-----
-AMoAdCocos2dxModule::showInterstitialAd(SID);
+void HelloWorld::clicked()
+{
+  //広告がロードされているかどうかを確認する
+  if(AMoAdCocos2dxModule::isLoadedInterstitialAd(SID)) {
+    //広告表示
+    AMoAdCocos2dxModule::showInterstitialAd(SID);
+  }
+}
 ----
 
 === パラメタの説明
