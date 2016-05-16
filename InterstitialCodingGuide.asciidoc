@@ -21,16 +21,26 @@
 [AMoAdInterstitial setLandscapePanelWithSid:kSid image:panelImage];
 ```
 . 広告面をクリックできるかどうかを設定する：デフォルトはYES +
-`[AMoAdInterstitial setDisplayWithSid:kSid clickable:NO];`
+```objc
+[AMoAdInterstitial setDisplayWithSid:kSid clickable:NO];
+```
 . 確認ダイアログを表示するかどうかを設定する：デフォルトはYES +
-`[AMoAdInterstitial setDialogWithSid:kSid shown:NO];`
+```objc
+[AMoAdInterstitial setDialogWithSid:kSid shown:NO];
+```
 . 広告表示後、自動でリロードするかどうかを設定する：デフォルトはYES +
 NOを指定した場合、毎回、ロードする必要があります。
-`[AMoAdInterstitial setAutoReloadWithSid:kSid autoReload:NO];`
+```objc
+[AMoAdInterstitial setAutoReloadWithSid:kSid autoReload:NO];
+```
 . 広告のロードを行う。 +
-`[AMoAdInterstitial loadAdWithSid:kSid completion:completion];`
+```objc
+[AMoAdInterstitial loadAdWithSid:kSid completion:completion];
+```
 . 広告を表示したいタイミングで、以下のメソッドを呼び出します。 +
-`[AMoAdInterstitial showAdWithSid:kSid completion:completion];`
+```objc
+[AMoAdInterstitial showAdWithSid:kSid completion:completion];
+```
 
 TIP: パネル以外の画像も設定できます。以下を参照してください。
 画像のサイズについては、
