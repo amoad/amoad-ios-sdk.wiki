@@ -1,11 +1,6 @@
-:Version: 1.0.1
 :toc: macro
-:toc-title: 目次
-:toclevels: 4
 
-= AMoAd Cocos2d-x Module {version} Guide
-
-toc::[]
+= インタースティシャル広告 導入ガイド for Cocos2d-x Module
 
 :numbered:
 :sectnums:
@@ -13,7 +8,9 @@ toc::[]
 == 概要
 
 === はじめに
-AMoAd Cocos2d-x Module（以下、モジュール）を適用することで、Cocos2d-xアプリにAMoAdネットワークの広告を表示することが可能になります。
+AMoAd Cocos2d-x Module（以下、モジュール）を適用することで、
+Cocos2d-xアプリにAMoAdネットワークの広告を
+表示することが可能になります。
 
 TIP: 広告の表示には別途、AMoAd SDKが必要です。
 
@@ -59,5 +56,4 @@ Android版モジュールブリッジの実装
 == ビルド、環境設定
 AMoAd SDK for iOS/Androidを導入して、通常の手順にてCocos2d-xプロジェクトのビルドを行ってください。
 
-NOTE: SDKの導入については、こちら（link:../Install/Install.asciidoc[iOS版]
-/link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[Android版]）をご参照ください。
+NOTE: SDKの導入については、link:Install[こちら]をご参照ください。
