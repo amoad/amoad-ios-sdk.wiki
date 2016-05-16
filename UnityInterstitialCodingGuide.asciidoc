@@ -10,11 +10,16 @@
 === スクリプトの流れ
 
 . 管理画面から発行されるsidを指定してRegisterInterstitialAd()メソッドでプラグインを登録します。 +
-`AMoAdUnityPlugin.RegisterInterstitialAd (sid);`
+
+	AMoAdUnityPlugin.RegisterInterstitialAd (sid);
+
 . パネル画像をファイル名で設定します。 +
-`AMoAdUnityPlugin.SetInterstitialPanel (sid, imageName);`
+
+	AMoAdUnityPlugin.SetInterstitialPanel (sid, imageName);
+
 . ボタン押下時など広告の表示を開始したいタイミングで、ShowInterstitialAd()メソッドを呼び出します。 +
-`AMoAdUnityPlugin.ShowInterstitialAd (sid);`
+
+	AMoAdUnityPlugin.ShowInterstitialAd (sid);
 
 TIP: パネル以外の画像を標準画像から変える場合は、担当営業までお問合せください
 
