@@ -1,6 +1,6 @@
 :toc: macro
 
-= インタースティシャル広告 導入ガイド for Cocos2d-x Module
+= Cocos2d-x Module 導入ガイド
 
 :numbered:
 :sectnums:
