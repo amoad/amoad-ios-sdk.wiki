@@ -52,14 +52,14 @@ TIP: /UnityPlugin/AMoAdUnityPlugin.unitypackage
 
 . プラグインを適用するUnityアプリのプロジェクトを開きます。
 
-image:images/U4_1_1_1.png[
+image:Images/U4_1_1_1.png[
 "Importing package", width=90%]
 
 [start=2]
 . AMoAdUnityPlugin.unitypackageをダブルクリックします。
 . Importing packageダイアログが開きます。
 
-image:images/U4_1_1_3.png[
+image:Images/U4_1_1_3.png[
 "Importing package", width=400]
 
 [start=4]
@@ -67,7 +67,7 @@ image:images/U4_1_1_3.png[
 . ProjectビューのAssets/Pluginsフォルダに以下のファイルがコピーされます。
 
 
-image:images/U4_1_1_5.png[
+image:Images/U4_1_1_5.png[
 "Importing package", width=400]
 
 [horizontal]
@@ -86,12 +86,12 @@ Android版プラグインブリッジの実装
 ==== Unity
 通常の手順にてUnityのBuildを行い、Xcodeプロジェクトを生成してください。その後、AMoAd SDKを導入します。
 
-image:images/U6_1_1.png[
+image:Images/U6_1_1.png[
 "iOS Unity Build", width=600]
 
 NOTE: Bundle Identifierを指定してください。
 
-image:images/U3_1_1_T.png[
+image:Images/U3_1_1_T.png[
 "Importing package", width=200px]
 
 ==== Xcode
@@ -110,7 +110,7 @@ link:https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/Install/Instal
 ==== Unity
 通常の手順にてUnityのBuildを行ってください。出力されたフォルダをEclipseなどでインポートしてください。その後、AMoAd SDKを導入します。
 
-image:images/U6_2_1.png[
+image:Images/U6_2_1.png[
 "Android", width=600]
 
 ==== Eclipse
