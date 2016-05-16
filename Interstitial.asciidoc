@@ -40,9 +40,9 @@ NOTE: 広告取得エラーの場合、インタースティシャル広告は�
 [options="header"]
 |===
 |プラグイン |対応状況 |マニュアル |サンプルコード
-|なし（AMoAd SDK） |対応済み |link:../Display/InterstitialCodingGuide[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/DisplayInterstitial/[あり]
-|link:../UnityPlugin/Guide.asciidoc[Unityプラグイン] |対応済み |link:../UnityPlugin/Interstitial.asciidoc[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/UnityPlugin/[あり]
-|link:../Cocos2dxModule/Guide.asciidoc[Cocos2d-xモジュール] |対応済み |link:../Cocos2dxModule/Interstitial.asciidoc[あり] |なし（担当営業までお問合せください）
+|なし（AMoAd SDK） |対応済み |link:InterstitialCodingGuide[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/DisplayInterstitial/[あり]
+|Unityプラグイン |対応済み |link:UnityInterstitialCodingGuide[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/UnityPlugin/[あり]
+|link:Cocos2d-xモジュール |対応済み |link:Cocos2dxInterstitialCodingGuide[あり] |なし（担当営業までお問合せください）
 |AdMobメディエーション アダプタ |未対応（開発中） |- |-
 |===
 
