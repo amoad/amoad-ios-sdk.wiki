@@ -1,9 +1,9 @@
-## インストール
+## ディスプレイ広告
+### インストール
 - [SDK導入ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/Install)
 - [Unityプラグイン](https://github.com/amoad/amoad-ios-sdk/wiki/UnityInstall)
 - [Cocos2d-xモジュール](https://github.com/amoad/amoad-ios-sdk/wiki/Cocos2dxInstall)
 
-## ディスプレイ広告
 ### インライン
 - [SDK実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/CodingGuide)
 - [Unity実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/UnityCodingGuide)
