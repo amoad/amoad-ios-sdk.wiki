@@ -161,6 +161,6 @@ public class AMoAdUnityPluginSample : MonoBehaviour {
 . AMoAdUnityPluginSample.csのSIDに管理画面から発行されるsidを入力してください
 . Register()のパラメタ、bannerSizeに管理画面に指定した広告サイズを記入してください
 . その他、表示設定を変えたいときはRegister()メソッドのパラメタを変更してください
-. 導入ガイド(link:SdkInstallForAndroidStudio[SDK], link:SdkInstallForUnity[Unityプラグイン])の手順に従いプラグイン、SDKの導入、ビルドを行ってください
+. link:UnityInstall[導入ガイド]の手順に従いプラグイン、SDKの導入、ビルドを行ってください
 
 表示設定の詳細は上記、パラメタの説明をご参照ください。
