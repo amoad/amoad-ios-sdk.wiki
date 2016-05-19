@@ -1,6 +1,5 @@
 :toc: macro
 :toc-title: 目次
-:toclevels: 4
 
 = SDK 導入ガイド for iOS
 
@@ -36,8 +35,6 @@ image:Images/SDK01.png[
 
 TIP: 自動的に追加されなかった場合は＋ボタンから手動で追加してください。
 
-NOTE: Framework化する予定です
-
 === 関連フレームワークの追加
 
 . TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブラリを追加する。
@@ -48,6 +45,8 @@ NOTE: Framework化する予定です
 |AdSupport.framework |Required
 |ImageIO.framework |Required
 |StoreKit.framework |Required
+|AVFoundation.framework |Required
+|CoreMedia.framework |Required
 |===
 
 image:Images/FW01.png[
