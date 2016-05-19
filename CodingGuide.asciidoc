@@ -19,14 +19,14 @@ AMoAd SDK for iOS（以下、本SDKと表記します）は、iOSデベロッパ
 
 . Interface BuilderにUIImageViewを配置します。
 
-image:images/B5_1.png[
+image:Images/B5_1.png[
 "UIImageView", width=90%]
 
 TIP: AMoAdViewはUIImageViewのサブクラスなので最初の広告が表示されるまでに表示する画像を指定することができます。
 
 === Custom Class
 
-image:images/B5_2.png[
+image:Images/B5_2.png[
 "Custom Class", width=450]
 
 [start=2]
@@ -142,7 +142,7 @@ TIP: ソースコードからローテーションを止めたり間隔を制御
 組み込みが正しく行われたかどうかは、管理画面から発行されるsidを設定していただくことで、確認いただけます。
 広告枠を作成いただくと、AMoAdで広告枠の審査を行わせていただきます。広告枠の審査が完了するまでは、以下のバナーが表示されます。
 
-image:images/B8_1.png[
+image:Images/B8_1.png[
 "テスト検証", 400]
 
 TIP: 広告枠の審査が完了すると、広告主から提供されている広告が配信されるようになります。
