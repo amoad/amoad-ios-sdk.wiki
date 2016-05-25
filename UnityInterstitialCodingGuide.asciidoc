@@ -22,10 +22,6 @@
 
 	AMoAdUnityPlugin.setDisplayWithSid (sid, clickable);
 
-. 確認ダイアログを表示するかどうかを設定する：デフォルトはYES +
-
-	AMoAdUnityPlugin.setDialogWithSid (sid, shown);
-
 . 広告表示後、自動でリロードするかどうかを設定する：デフォルトはYES +
 NOを指定した場合、毎回、ロードする必要があります。 + 
 
