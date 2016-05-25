@@ -38,7 +38,6 @@ bool HelloWorld::init()
   //AMoAdCocos2dxModule::setInterstitialPortraitPanel (sid, "縦画面のパネルに使用する画像ファイル名");
   //AMoAdCocos2dxModule::setInterstitialLandscapePanel (sid, "横画面のパネルに使用する画像ファイル名");
   //AMoAdCocos2dxModule::setInterstitialDisplayClickable (sid, clickable);
-  //AMoAdCocos2dxModule::setInterstitialDialogShown (sid, shown);
   //AMoAdCocos2dxModule::setInterstitialAutoReload(AD_SID, false);
   AMoAdCocos2dxModule::loadInterstitialAd (sid);
 }
