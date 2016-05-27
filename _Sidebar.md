@@ -3,20 +3,19 @@
 - [SDK導入ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/Install)
 
 ### ネイティブHTML
-スタイルを管理画面よりHTML+CSSでデザインできるネイティブ広告です。
+管理画面よりHTML+CSSでデザインできる
 - [SDK実装ガイド](https://github.com/amoad/amoad-native-ios-sdk)
 - [Unity実装ガイド](https://github.com/amoad/amoad-native-unity-sdk)
 - [Cocos2d-x実装ガイド](https://github.com/amoad/amoad-native-cocos2dx-sdk)
 
 ### インフィード
-アプリのコンテンツに広告画像とテキストを表示することができるネイティブ広告です。
-- [SDK実装ガイド](https://github.com/amoad/amoad-nativelist-ios-sdk)
+コンテンツに広告画像とテキストを表示できる
+- [実装ガイド](https://github.com/amoad/amoad-nativelist-ios-sdk)
 
 ### プリロール
-[概要](https://github.com/amoad/amoad-ios-sdk/wiki/Interstitial)
-- [SDK実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/InterstitialCodingGuide)
-- [Unity実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/UnityInterstitialCodingGuide)
-- [Cocos2d-x実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/Cocos2dxInterstitialCodingGuide)
+[概要](https://github.com/amoad/amoad-ios-sdk/wiki/PreRoll)
+- [実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/PreRollCodingGuide)
+- [サンプルコード](https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/NativePreRoll/AMoAdNativePreRoll)
 
 
 ## ディスプレイ広告
