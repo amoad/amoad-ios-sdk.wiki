@@ -59,5 +59,3 @@ renderAdWithSid:tag:view:...メソッドで広告テンプレートに広告を�
 TIP: UIViewの上にUIImageViewとUILabelを配置します。
 広告要素にはそれぞれ番号が振られており、
 Tagにその番号を指定することで自動的に広告が描画されます。
-
-IMPORTANT: 詳細は Native SDK Guide for iOS を参照ください。
