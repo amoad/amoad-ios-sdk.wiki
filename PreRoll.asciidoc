@@ -11,7 +11,7 @@
 
 .プリロール広告 実装例
 [horizontal]
-image:images/preroll_sample.png[
+image:Images/preroll_sample.png[
 "プリロール広告 実装例1", width=250px
 ]&nbsp;&nbsp;&nbsp;&nbsp;
 
@@ -33,7 +33,7 @@ SDKの導入については、こちら（link:https://github.com/amoad/amoad-io
 「広告枠フォーマット」をプリロールに設定してください。
 
 [horizontal]
-image:images/preroll_admin.png["管理画面の設定", width=600px]
+image:Images/preroll_admin.png["管理画面の設定", width=600px]
 
 == 仕様
 広告領域::
