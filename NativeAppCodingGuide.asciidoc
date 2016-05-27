@@ -5,8 +5,6 @@
 :numbered:
 :sectnums:
 
-NOTE: SDKのインストール方法につきましては、link:https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/Install/Install.asciidoc[インストールガイド]をご参照ください。
-
 == 導入に必要な実装手順（UIView）
 
 === importが必要なヘッダーファイル
