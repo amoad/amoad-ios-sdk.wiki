@@ -51,3 +51,16 @@
 [概要](https://github.com/amoad/amoad-ios-sdk/wiki/ListView)
 - [実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/ListViewCodingGuide)
 
+
+## その他
+
+### AdMobメディエーション アダプタ
+
+- [導入ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/AdMobMediation/AdMobSetup.asciidoc)
+- [アダプタのダウンロード](https://github.com/amoad/amoad-ios-sdk/raw/master/AdMobMediation/libAMoAdGmAdapter.a)
+
+
+### WebViewサポート機能
+
+- [WebViewサポート機能 実装ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/WebView/guide.md)
+
