@@ -9,8 +9,7 @@
 - [Unity実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/UnityCodingGuide)
 - [Cocos2d-x実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/Cocos2dxCodingGuide)
 
-### インタースティシャル
-[概要](https://github.com/amoad/amoad-ios-sdk/wiki/Interstitial)
+### [インタースティシャル](https://github.com/amoad/amoad-ios-sdk/wiki/Interstitial)
 - [SDK実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/InterstitialCodingGuide)
 - [Unity実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/UnityInterstitialCodingGuide)
 - [Cocos2d-x実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/Cocos2dxInterstitialCodingGuide)
@@ -30,8 +29,7 @@
 コンテンツに広告画像とテキストを表示できる
 - [実装ガイド](https://github.com/amoad/amoad-nativelist-ios-sdk)
 
-### プリロール
-[概要](https://github.com/amoad/amoad-ios-sdk/wiki/PreRoll)
+### [プリロール](https://github.com/amoad/amoad-ios-sdk/wiki/PreRoll)
 - [実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/PreRollCodingGuide)
 - [サンプルコード](https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/NativePreRoll/AMoAdNativePreRoll)
 
@@ -42,12 +40,10 @@
 ### インストール
 - [SDK導入ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/Install)
 
-### ネイティブApp
-[概要](https://github.com/amoad/amoad-ios-sdk/wiki/NativeApp)
+### [ネイティブApp](https://github.com/amoad/amoad-ios-sdk/wiki/NativeApp)
 - [実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/NativeAppCodingGuide)
 
-### リストビュー
-[概要](https://github.com/amoad/amoad-ios-sdk/wiki/ListView)
+### [リストビュー](https://github.com/amoad/amoad-ios-sdk/wiki/ListView)
 - [実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/ListViewCodingGuide)
 
 
@@ -56,7 +52,7 @@
 ### AdMobメディエーション アダプタ
 
 - [導入ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/AdMobMediation/AdMobSetup.asciidoc)
-- [アダプタのダウンロード](https://github.com/amoad/amoad-ios-sdk/raw/master/AdMobMediation/libAMoAdGmAdapter.a)
+- [ダウンロード](https://github.com/amoad/amoad-ios-sdk/raw/master/AdMobMediation/libAMoAdGmAdapter.a)
 
 
 ### WebViewサポート機能
