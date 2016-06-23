@@ -57,4 +57,4 @@
 
 ### WebViewサポート機能
 
-- [WebViewサポート機能 実装ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/WebView/guide.md)
+- [WebViewサポート機能 実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/WebViewSupport)
