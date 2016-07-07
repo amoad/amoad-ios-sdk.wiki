@@ -22,7 +22,7 @@
 ### ネイティブHTML
 管理画面よりHTML+CSSでデザインできる
 - [SDK実装ガイド](https://github.com/amoad/amoad-native-ios-sdk)
-- [Unity実装ガイド](https://github.com/amoad/amoad-native-unity-sdk)
+- [Unity実装ガイド](https://github.com/amoad/amoad-unity-plugin)
 - [Cocos2d-x実装ガイド](https://github.com/amoad/amoad-native-cocos2dx-sdk)
 
 ### インフィード
