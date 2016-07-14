@@ -17,7 +17,7 @@
 - [実装ガイド](NativeHtmlCodingGuide)
 -->
 
-### インフィード
+### インフィード広告
 <!--
 - [概要](Infeed)
 - [実装ガイド](InfeedCodingGuide)
@@ -25,25 +25,27 @@
 コンテンツに広告画像とテキストを表示できる
 - [実装ガイド](https://github.com/amoad/amoad-nativelist-ios-sdk)
 
-### スクリーン（プリロール）
+### スクリーン（プリロール）広告
 - [概要](PreRoll)
 - [実装ガイド](PreRollCodingGuide)
 
 ### 旧ネイティブ広告
 ネイティブHTML広告、インフィード広告の利用をご検討ください。
 
-#### ネイティブApp
+ネイティブApp
+
 - [概要](NativeApp)
 - [実装ガイド](NativeAppCodingGuide)
 
-#### リストビュー
+リストビュー
+
 - [概要](ListView)
 - [実装ガイド](ListViewCodingGuide)
 
 
 ### その他
 
-#### AdMobメディエーション アダプタ
+AdMobメディエーション アダプタ
 
 - [導入ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/AdMobMediation/AdMobSetup.asciidoc)
 - [ダウンロード](https://github.com/amoad/amoad-ios-sdk/raw/master/AdMobMediation/libAMoAdGmAdapter.a)
@@ -52,3 +54,7 @@
 ### WebViewサポート機能
 
 - [WebViewサポート機能 実装ガイド](WebViewSupport)
+
+### ログ・トレース機能
+
+- [設定ガイド](Logger)
