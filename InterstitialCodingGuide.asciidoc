@@ -2,7 +2,7 @@
 :toc-title: 目次
 :toclevels: 4
 
-= インタースティシャル広告 実装ガイド for iOS
+= インタースティシャル広告 実装ガイド
 
 :numbered:
 :sectnums:
