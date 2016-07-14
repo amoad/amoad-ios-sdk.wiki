@@ -25,7 +25,7 @@
 コンテンツに広告画像とテキストを表示できる
 - [実装ガイド](https://github.com/amoad/amoad-nativelist-ios-sdk)
 
-### スクリーン（プリロール）広告
+### スクリーン(プリロール)広告
 - [概要](PreRoll)
 - [実装ガイド](PreRollCodingGuide)
 
