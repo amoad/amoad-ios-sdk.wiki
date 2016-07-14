@@ -1,7 +1,7 @@
 :toc: macro
 :toc-title: 目次
 
-= AMoAd SDK Guide for iOS
+= インライン広告 実装ガイド
 
 :numbered:
 :sectnums:
