@@ -1,18 +1,18 @@
 :toc: macro
 
-= プリロール広告
+= スクリーン（プリロール）広告
 
 :numbered:
 :sectnums:
 
-== プリロール広告とは
+== スクリーン広告とは
 マンガアプリなどで、コンテンツの前後に入れる広告です。
 指定レイアウトに広告以外のUI配置もできます。
 
-.プリロール広告 実装例
+.スクリーン広告 実装例
 [horizontal]
 image:Images/preroll_sample.png[
-"プリロール広告 実装例1", width=250px
+"スクリーン広告 実装例1", width=250px
 ]&nbsp;&nbsp;&nbsp;&nbsp;
 
 == 対象
@@ -29,8 +29,8 @@ SDKの導入については、こちら（link:https://github.com/amoad/amoad-io
 /link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[Android版]）をご参照ください。
 
 == 広告枠の設定
-プリロール広告を配信するためには「枠の種類」をアプリに、 +
-「広告枠フォーマット」をプリロールに設定してください。
+スクリーン広告を配信するためには「枠の種類」をアプリに、 +
+「広告枠フォーマット」をスクリーンに設定してください。
 
 [horizontal]
 image:Images/preroll_admin.png["管理画面の設定", width=600px]
