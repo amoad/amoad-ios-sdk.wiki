@@ -15,19 +15,6 @@ image:Images/preroll_sample.png[
 "スクリーン広告 実装例1", width=250px
 ]&nbsp;&nbsp;&nbsp;&nbsp;
 
-== 対象
-
-[options="header"]
-|===
-|OS |対応状況 |マニュアル |サンプルコード
-|iOS |対応済み |link:Guide_preroll.asciidoc[あり] |link:../../Samples/NativePreRoll/AMoAdNativePreRoll[あり]
-|Android |対応済み |link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Programming-PreRoll.asciidoc[あり] |link:https://github.com/amoad/amoad-android-sdk/tree/master/Samples/AMoAdPreRollSample[あり]
-|===
-
-NOTE: 広告の表示には、AMoAd SDKが必要です。 +
-SDKの導入については、こちら（link:https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/Install/Install.asciidoc[iOS版]
-/link:https://github.com/amoad/amoad-android-sdk/blob/master/Documents/Setup.asciidoc[Android版]）をご参照ください。
-
 == 広告枠の設定
 スクリーン広告を配信するためには「枠の種類」をアプリに、 +
 「広告枠フォーマット」をスクリーンに設定してください。
