@@ -148,3 +148,9 @@ static NSString *const kTag = @"UserPreRollAd";
 |変数名 |Type 2+|Value
 |reportParam |NSMutableDictionary 2+|キー＆バーリュ
 |===
+
+=== API
+
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdNativePreRoll.h[AMoAd PreRoll API]
+
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
