@@ -276,14 +276,15 @@ TIP: 広告サイズの調整にレスポンシブを選択すると、端末の
 .ViewController.m
 [source,objective-c]
 ----
-static NSString *const kSid = @"管理画面から発行されるSIDを設定してください"
+static NSString *const kSid = @"管理画面から発行されるSIDを設定してください";
 
 - (void)viewDidLoad {
     [super viewDidLoad];
 
-    UIImage *initialImage = [UIImage imageNamed:@"b320_50@2x.png"]
+    // 初期表示画像の取得
+    UIImage *initialImage = [UIImage imageNamed:@"b320_50@2x.png"];
 
-    // 広告の設置
+    // 広告オブジェクトの生成
     AMoAdView *amoadView = [[AMoAdView alloc] initWithImage:initialImage
                                                  adjustMode:AMoAdAdjustModeFixed];
 
@@ -315,29 +316,36 @@ static NSString *const kSid = @"管理画面から発行されるSIDを設定し
 .ViewController.m
 [source,objective-c]
 ----
-- (void)viewDidLoad
-{
+static NSString *const kSid = @"管理画面から発行されるSIDを設定してください";
+
+- (void)viewDidLoad {
     [super viewDidLoad];
 
-    // 広告の設置
-    NSString *sid = @"管理画面から発行されるSIDを設定してください";
+    // 広告表示座標（サイズは広告取得後、広告サイズに更新される）
+    CGRect frame = CGRectMake(5, 40, 320, 50);
 
-    // 座標で指定する場合
-    // 位置の指定(hAlign:,vAlign:)はNoneにする。
-    AMoAdView *amoadView = [[AMoAdView alloc] initWithSid:sid bannerSize:AMoAdBannerSizeB320x50
-      hAlign:AMoAdHorizontalAlignNone vAlign:AMoAdVerticalAlignNone adjustMode:AMoAdAdjustModeFixed
-      x:0 y:60 delegate:self];
+    // 広告オブジェクトの生成
+    AMoAdView *amoadView = [[AMoAdView alloc] initWithFrame:frame
+                                                 adjustMode:AMoAdAdjustModeFixed];
 
-    // 横方向は中央寄せ、縦方向のみ座標で指定する場合
-    // hAlign:AMoAdHorizontalAlignCenter , vAlign:AMoAdVerticalAlignNone を指定する。
-    // x:に指定した数値は無視される。
-    // AMoAdView *amoadView = [[AMoAdView alloc] initWithSid:sid bannerSize:AMoAdBannerSizeB320x50
-    //   hAlign:AMoAdHorizontalAlignCenter vAlign:AMoAdVerticalAlignNone adjustMode:AMoAdAdjustModeFixed
-    //   x:0 y:60 delegate:self];
+    // デリゲートを設定する
+    amoadView.delegate = self;
 
-    amoadView.image = [UIImage imageNamed:@"640_100.gif"];
+    // 初期表示画像を設定する
+    amoadView.delegate = [UIImage imageNamed:@"b320_50@2x.png"];
+
+    // 横方向、縦方向いずれかだけ位置(中央寄せ等、上寄せ等)で指定することも可能
+    // amoadView.horizontalAlign = AMoAdHorizontalAlignCenter;
+    // amoadView.verticalAlign = AMoAdVerticalAlignBottom;
+
+    // ローテーション時のアニメーションを設定する
     amoadView.rotateTransition = AMoAdRotateTransitionFlipFromLeft;
+
+    // クリック時のアニメーションを設定する
     amoadView.clickTransition = AMoAdClickTransitionJump;
+
+    // 広告ID（sid）を設定する
+    amoadView.sid = kSid;
 
     [self.view addSubview:amoadView];
 
