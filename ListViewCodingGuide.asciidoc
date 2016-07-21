@@ -813,6 +813,8 @@ coder.titleLongAttributes = @{ NSForegroundColorAttributeName : [UIColor redColo
 
 == その他の実装について
 
-=== ログ・トレースの出力方法
+=== API
 
-link:../Common/Logger.md[ロギング・トレース機能]
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdNativeView.h[AMoAd Native View API]
+
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
