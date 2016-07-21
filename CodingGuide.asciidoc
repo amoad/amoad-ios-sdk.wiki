@@ -383,7 +383,7 @@ override func viewDidLoad() {
     amoadView.clickTransition = .Jump
 
     // 広告ID（sid）を設定する
-    amoadView.sid = kSid
+    amoadView.sid = ViewController.kSid
 
     self.view.addSubview(amoadView)
 }
