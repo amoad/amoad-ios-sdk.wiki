@@ -155,12 +155,6 @@ TIP: 広告枠の審査が完了すると、広告主から提供されている
 === AMoAdView
 AMoAd SDK for iOS で公開されているAPIを以下にまとめます。
 
-==== initWithSid:bannerSize:hAlign:vAlign:adjustMode:delegate:
-サイズ と位置で初期化します。
-
-==== initWithSid:bannerSize:hAlign:vAlign:adjustMode:x :y:delegate:
-サイズ と座標で初期化します。
-
 ==== フレームを指定して初期化する
 ```objc
 - (instancetype)initWithFrame:(CGRect)frame
@@ -204,11 +198,6 @@ AMoAd SDK for iOS で公開されているAPIを以下にまとめます。
 |===
 |パラメタ名 |Type 2+|Value
 |sid |NSString 2+|管理画面から発行されるsidを設定してください
-.5+|bannerSize .5+|AMoAdBannerSize 2+|広告サイズ
-|B320x50 |320×50
-|B320x100 |320×100
-|B300x250 |300×250
-|B728x90 |728×90 (iPad用)
 .5+|hAlign .5+|AMoAdHorizontalAlign 2+|水平方向の表示位置
 |None |なし（x座標指定）
 |Left |左寄せ
@@ -222,8 +211,6 @@ AMoAd SDK for iOS で公開されているAPIを以下にまとめます。
 .3+|adjustMode .3+|AMoAdAdjustMode 2+|広告サイズの調整
 |Fixed |固定
 |Responsive |レスポンシブ
-|x |CGFloat 2+|x座標（hAlignがNoneのときのみ有効）
-|y |CGFloat 2+|y座標（vAlignがNoneのときのみ有効）
 |===
 
 TIP: 広告サイズの調整にレスポンシブを選択すると、端末のサイズに合わせて広告が拡大縮小します。
@@ -237,12 +224,10 @@ TIP: 広告サイズの調整にレスポンシブを選択すると、端末の
 
 ==== 非推奨
 以下のメソッドは非推奨となり、今後のバージョンでは使用できなくなる可能性があります。
-
-[options="header"]
-|===
-|メソッド名
-|initWithFrame:
-|===
+```objc
+- (instancetype)initWithSid:(NSString *)sid bannerSize:(AMoAdBannerSize)bannerSize hAlign:(AMoAdHorizontalAlign)hAlign vAlign:(AMoAdVerticalAlign)vAlign adjustMode:(AMoAdAdjustMode)adjustMode delegate:(id)delegate DEPRECATED_ATTRIBUTE;
+- (instancetype)initWithSid:(NSString *)sid bannerSize:(AMoAdBannerSize)bannerSize hAlign:(AMoAdHorizontalAlign)hAlign vAlign:(AMoAdVerticalAlign)vAlign adjustMode:(AMoAdAdjustMode)adjustMode x:(CGFloat)x y:(CGFloat)y delegate:(id)delegate DEPRECATED_ATTRIBUTE;
+```
 
 以下のプロパティは対応する新しいプロパティに変更されました。以前のプロパティも使用することは可能ですが、非推奨となり、今後のバージョンでは使用できなくなる可能性があります。
 [options="header"]
@@ -255,9 +240,10 @@ TIP: 広告サイズの調整にレスポンシブを選択すると、端末の
 ==== 非対応
 以下のプロパティ、メソッドは非対応となり呼び出しても何も起こりません。
 
-|===
-enableModal、rootController、currentContentSizeIdentifier、enableRotation、displayAd、startRotation、stopRotation
-|===
+```objc
+- (instancetype)initWithSid:(NSString *)sid bannerSize:(AMoAdBannerSize)bannerSize hAlign:(AMoAdHorizontalAlign)hAlign vAlign:(AMoAdVerticalAlign)vAlign adjustMode:(AMoAdAdjustMode)adjustMode __attribute__((unavailable("This method is not available.")));
+- (instancetype)initWithSid:(NSString *)sid bannerSize:(AMoAdBannerSize)bannerSize hAlign:(AMoAdHorizontalAlign)hAlign vAlign:(AMoAdVerticalAlign)vAlign adjustMode:(AMoAdAdjustMode)adjustMode x:(CGFloat)x y:(CGFloat)y __attribute__((unavailable("This method is not available.")));
+```
 
 === AMoAdDelegateプロトコル
 [options="header"]
