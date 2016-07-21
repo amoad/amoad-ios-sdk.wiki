@@ -161,6 +161,45 @@ AMoAd SDK for iOS で公開されているAPIを以下にまとめます。
 ==== initWithSid:bannerSize:hAlign:vAlign:adjustMode:x :y:delegate:
 サイズ と座標で初期化します。
 
+==== フレームを指定して初期化する
+```objc
+- (instancetype)initWithFrame:(CGRect)frame
+```
+
+==== 初期表示画像・ハイライト画像を指定して初期化する
+```objc
+- (instancetype)initWithImage:(UIImage *)image
+             highlightedImage:(UIImage *)highlightedImage
+                   adjustMode:(AMoAdAdjustMode)adjustMode
+```
+
+==== Xib/storyboardから初期化時に呼ばれる
+```objc
+- (instancetype)initWithCoder:(NSCoder *)aDecoder
+```
+
+==== CGRectZeroで初期化する
+```objc
+- (instancetype)init;
+```
+
+==== 初期表示画像を指定して初期化する
+```objc
+- (instancetype)initWithImage:(UIImage *)image
+                   adjustMode:(AMoAdAdjustMode)adjustMode;
+```
+
+==== 初期表示画像を指定して初期化する（広告サイズ調整：固定）
+```objc
+- (instancetype)initWithImage:(UIImage *)image;
+```
+
+==== 初期表示画像・ハイライト画像を指定して初期化する（広告サイズ調整：固定）
+```objc
+- (instancetype)initWithImage:(UIImage *)image
+             highlightedImage:(UIImage *)highlightedImage;
+```
+
 [options="header"]
 |===
 |パラメタ名 |Type 2+|Value
