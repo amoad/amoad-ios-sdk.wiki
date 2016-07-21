@@ -47,7 +47,7 @@
 
 **AdMobメディエーション**<br />
 - [導入ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/AdMobMediation/AdMobSetup.asciidoc)
-- [ダウンロード](https://github.com/amoad/amoad-ios-sdk/raw/master/AdMobMediation/libAMoAdGmAdapter.a)
+- [ダウンロード](https://github.com/amoad/amoad-ios-sdk/blob/master/AdMobMediation/libAMoAdGmAdapter.a)
 
 
 ### WebViewサポート機能
