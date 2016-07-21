@@ -288,14 +288,14 @@ static NSString *const kSid = @"管理画面から発行されるSIDを設定し
     AMoAdView *amoadView = [[AMoAdView alloc] initWithImage:initialImage
                                                  adjustMode:AMoAdAdjustModeFixed];
 
+    // デリゲートを設定する
+    amoadView.delegate = self;
+
     // 横方向を中央寄せ(AMoAdHorizontalAlignCenter)に指定
     amoadView.horizontalAlign = AMoAdHorizontalAlignCenter;
 
     // 縦方向を下寄せ(AMoAdVerticalAlignBottom) に指定
     amoadView.verticalAlign = AMoAdVerticalAlignBottom;
-
-    // デリゲートを設定する
-    amoadView.delegate = self;
 
     // ローテーション時のアニメーションを設定する
     amoadView.rotateTransition = AMoAdRotateTransitionFlipFromLeft;
@@ -357,15 +357,33 @@ static NSString *const kSid = @"管理画面から発行されるSIDを設定し
 .ViewController.swift
 [source,swift]
 ----
+static let kSid = "管理画面から発行されるSIDを設定してください"
 override func viewDidLoad() {
     super.viewDidLoad()
 
-    // 広告の設置
-    let sid = "管理画面から発行されるSIDを設定してください"
-    let amoadView = AMoAdView(sid: sid, bannerSize: .B300x100, hAlign: .Center, vAlign: .Bottom,
-        adjustMode: .Responsive, delegate: self)
+    // 初期表示画像の取得
+    let initialImage = UIImage(named:"b320_50@2x.png")
+
+    // 広告オブジェクトの生成
+    let amoadView = AMoAdView(image: initialImage, adjustMode: .Responsive)
+
+    // デリゲートを設定する
+    amoadView.delegate = self
+
+    // 横方向を中央寄せ(AMoAdHorizontalAlignCenter)に指定
+    amoadView.horizontalAlign = .Center
+
+    // 縦方向を下寄せ(AMoAdVerticalAlignBottom) に指定
+    amoadView.verticalAlign = .Bottom
+
+    // ローテーション時のアニメーションを設定する
     amoadView.rotateTransition = .FlipFromLeft
+
+    // クリック時のアニメーションを設定する
     amoadView.clickTransition = .Jump
+
+    // 広告ID（sid）を設定する
+    amoadView.sid = kSid
 
     self.view.addSubview(amoadView)
 }
