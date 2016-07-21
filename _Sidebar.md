@@ -1,5 +1,6 @@
 ### インストール
 - [導入ガイド](Install)
+ - [Swiftの場合](InstallSwift)
 
 ### インライン広告
 - [概要](Inline)
