@@ -107,7 +107,7 @@ AMoAdViewDelegateプロトコルを採用することでSDKからの通知を受
 ----
 import UIKit
 
-class ViewController: UIViewController, AMoAdViewDelegate {
+class ViewController: UIViewController {
 
     @IBOutlet weak var amoadView: AMoAdView!
 
