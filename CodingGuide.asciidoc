@@ -328,6 +328,8 @@ TIP: 各画面で同じ固有IDの広告を生成して追加することで広�
 
 == その他の実装について
 
-=== ログ・トレースの出力方法
+=== API
 
-link:../Common/Logger.md[ロギング・トレース機能]
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdView.h[AMoAd View API]
+
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
