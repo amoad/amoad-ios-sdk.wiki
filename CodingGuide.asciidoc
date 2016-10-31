@@ -107,31 +107,34 @@ AMoAdViewDelegateプロトコルを採用することでSDKからの通知を受
 ----
 import UIKit
 
-class ViewController: UIViewController, AMoAdViewDelegate {
+class ViewController: UIViewController {
 
-    @IBOutlet weak var amoadView: AMoAdView!
+  @IBOutlet weak var amoadView: AMoAdView!
 
-    override func viewDidLoad() {
-        super.viewDidLoad()
-        // AMoAdViewDelegateの設定.
-        self.amoadView.delegate = self;
-    }
+  override func viewDidLoad() {
+    super.viewDidLoad()
 
-    func AMoAdViewDidReceiveAd(amoadView: AMoAdView!) {
-        // 正常に広告を受信した
-    }
+　  // AMoAdViewDelegateの設定.
+    self.amoadView.delegate = self;
+  }
 
-    func AMoAdViewDidFailToReceiveAd(amoadView: AMoAdView!, error: NSError!) {
-        // 広告の取得に失敗した
-    }
+  func AMoAdViewDidReceiveAd(_ amoadView: AMoAdView!) {
+    print("正常に広告を受信した")
+  }
 
-    func AMoAdViewDidReceiveEmptyAd(amoadView: AMoAdView!) {
-        // 空の広告を受信した
-    }
+  func AMoAdViewDidFailToReceiveAd(_ amoadView: AMoAdView!, error: NSError!) {
+    print("広告の取得に失敗した（error:\(error)）")
+  }
+
+  func AMoAdViewDidReceiveEmptyAd(_ amoadView: AMoAdView!) {
+    print("空の広告を受信した")
+  }
 }
 ----
 
-TIP: Bridging Headerに、AMoAdView.hを指定する必要があります。
+TIP: AMoAdViewDelegateを明示的にインプリメントするとエラーが発生します
+
+TIP: Bridging Headerの設定は link:https://github.com/amoad/amoad-ios-sdk/wiki/InstallSwift[SDK導入ガイド（Swiftの場合の追記）] を参照ください
 
 == ローテーションの開始・停止
 本SDKは、管理画面の「自動更新間隔」で指定された間隔で自動的に広告をローテーション表示します。ローテーションさせたくない場合やAdMob広告ネットワークメディエーション等の外部機能でAMoAd SDKを制御する際は、管理画面の「自動更新間隔」に「0」を設定してください。
@@ -357,36 +360,40 @@ static NSString *const kSid = @"管理画面から発行されるSIDを設定し
 .ViewController.swift
 [source,swift]
 ----
-static let kSid = "管理画面から発行されるSIDを設定してください"
-override func viewDidLoad() {
+  static let kSid = "管理画面から発行されるSIDを設定してください"
+
+  override func viewDidLoad() {
     super.viewDidLoad()
+
+    AMoAdLogger.shared().logging = true
+    AMoAdLogger.shared().trace = true
 
     // 初期表示画像の取得
     let initialImage = UIImage(named:"b320_50@2x.png")
 
     // 広告オブジェクトの生成
-    let amoadView = AMoAdView(image: initialImage, adjustMode: .Responsive)
+    if let amoadView = AMoAdView(image: initialImage, adjustMode: .responsive) {
+      // デリゲートを設定する
+      amoadView.delegate = self
 
-    // デリゲートを設定する
-    amoadView.delegate = self
+      // 横方向を中央寄せ(AMoAdHorizontalAlignCenter)に指定
+      amoadView.horizontalAlign = .center
 
-    // 横方向を中央寄せ(AMoAdHorizontalAlignCenter)に指定
-    amoadView.horizontalAlign = .Center
+      // 縦方向を下寄せ(AMoAdVerticalAlignBottom) に指定
+      amoadView.verticalAlign = .bottom
 
-    // 縦方向を下寄せ(AMoAdVerticalAlignBottom) に指定
-    amoadView.verticalAlign = .Bottom
+      // ローテーション時のアニメーションを設定する
+      amoadView.rotateTransition = .flipFromLeft
 
-    // ローテーション時のアニメーションを設定する
-    amoadView.rotateTransition = .FlipFromLeft
+      // クリック時のアニメーションを設定する
+      amoadView.clickTransition = .jump
 
-    // クリック時のアニメーションを設定する
-    amoadView.clickTransition = .Jump
+      // 広告ID（sid）を設定する
+      amoadView.sid = ViewController.kSid
 
-    // 広告ID（sid）を設定する
-    amoadView.sid = ViewController.kSid
-
-    self.view.addSubview(amoadView)
-}
+      self.view.addSubview(amoadView)
+    }
+  }
 ----
 
 TIP: 各画面で同じ固有IDの広告を生成して追加することで広告情報が共有されます。
