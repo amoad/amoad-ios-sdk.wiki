@@ -30,6 +30,9 @@
 - [概要](PreRoll)
 - [実装ガイド](PreRollCodingGuide)
 
+### インフィード AfiO 広告
+- [実装ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/InFeed-AfiO-Coding-Guide)
+
 ### 旧ネイティブ広告
 ネイティブHTML広告、インフィード広告の利用をご検討ください。
 
