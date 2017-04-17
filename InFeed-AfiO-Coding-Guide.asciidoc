@@ -1,0 +1,200 @@
+:toc: macro
+
+= インフィード AfiO 実装ガイド
+
+:numbered:
+:sectnums:
+
+== 導入に必要な実装手順
+
+=== importが必要なヘッダーファイル
+必要なヘッダーファイルは下記です。
+
+* `AMoAdNativeView.h`
+
+=== 広告準備および事前取得（prepareAdWithSid）
+この処理を実行する事により、SID毎に必要な広告の事前取得を行います。
+
+.ViewController.m
+[source,objective-c]
+----
+#import "AMoAdNativeView.h"
+
+- (void)viewDidLoad {
+  [[AMoAdNativeViewManager sharedManager] prepareAdWithSid:kSid iconPreloading:YES imagePreloading:YES];
+}
+----
+
+引数については、下記一覧を参照してください。
+
+[options="header"]
+|===
+|引数名 |説明
+|sid |管理画面から発行される SID を設定してください
+|iconPreloading |アイコン画像の読み込み処理タイミングについて。YES：広告取得時に読み込み処理を実施する。NO（デフォルト値）：広告表示時に読み込み処理を実施
+|imagePreloading |メイン画像の読み込み処理タイミングについて。YES：広告取得時に読み込み処理を実施する。NO（デフォルト値）：広告表示時に読み込み処理を実施
+|===
+
+=== 広告用のレイアウトファイル作成
+
+Interface Builderを使用して、下記表を参考にレイアウトを作成する
+
+[options="header"]
+|===
+|要素 |クラス |タグ番号
+|アイコン画像 |UIImageView |1
+|メイン動画 |AMoAdNativeMainVideoView |7
+|タイトルショート |UILabel |3
+|タイトルロング |UILabel |4
+|サービス名 |UILabel |5
+|リンク |UIButton、UIImageView、UILabelなど、
+UIViewのサブクラス |6
+|===
+
+==== レイアウト作成サンプル
+
+.動画用のViewを配置し、クラスとタグ番号を設定する
+image:Images/afio_xib_01.png["Viewのクラスを設定する", width=80%]
+image:Images/afio_xib_02.png["Viewのタグ番号を設定する", width=80%]
+
+その他のViewも必要に応じて設置し、クラスとタグ番号を設定する
+
+=== 広告を表示する
+下記は広告を表示するサンプルです。
+
+.ViewController.m
+[source,objective-c]
+----
+- (void)viewDidLoad {
+  // [SDK] 広告取得描画
+  [[AMoAdNativeViewManager sharedManager] renderAdWithSid:kSid tag:kTag view:self.adView delegate:self];
+}
+----
+
+=== 広告デリゲートを設定する
+AMoAdNativeAppDelegate プロトコルを実装したオブジェクトを renderAd メソッドのdelegate引数に指定します。
+
+==== 実装例
+[source,objective-c]
+----
+@interface ViewController () <AMoAdNativeAppDelegate> // プロトコルを実装する
+@end
+
+@implementation ViewController
+
+- (void)viewDidLoad {
+  // ...
+  // [SDK] 広告取得描画
+  [[AMoAdNativeViewManager sharedManager] renderAdWithSid:kSid tag:kTag view:self.adView delegate:self];
+}
+
+// 広告情報受信
+- (void)amoadNativeDidReceive:(NSString *)sid tag:(NSString *)tag view:(UIView *)view state:(AMoAdNativeResult)state {
+}
+
+// アイコン画像受信
+- (void)amoadNativeIconDidReceive:(NSString *)sid tag:(NSString *)tag view:(UIView *)view state:(AMoAdNativeResult)state {
+}
+
+// メイン画像受信
+- (void)amoadNativeImageDidReceive:(NSString *)sid tag:(NSString *)tag view:(UIView *)view state:(AMoAdNativeResult)state {
+}
+
+// クリック
+- (void)amoadNativeDidClick:(NSString *)sid tag:(NSString *)tag view:(UIView *)view {
+}
+
+@end
+----
+
+==== タイミング
+
+image:Images/afio_callback_timing.png["Delegate Timing", width=60%]
+
+==== ステータス
+
+image:Images/afio_callback_status.png["Delegate Status", width=90%]
+
+=== 広告のタップ回数を設定する
+
+広告のタップ回数（ダブルクリックの場合は「2」）を指定できます。
+
+[source,objective-c]
+----
+// [SDK] 描画情報を生成する
+AMoAdNativeViewCoder *coder = [[AMoAdNativeViewCoder alloc] init];
+coder.numberOfTapsRequired = 2; // タップ回数を指定する
+
+// [SDK] 広告取得描画
+[[AMoAdNativeViewManager sharedManager] renderAdWithSid:kSid
+                                                    tag:kTag
+                                                   view:self.adView
+                                                  coder:coder   // 描画情報を指定する
+                                               delegate:self];
+----
+
+=== 文字列に属性を設定する
+
+AMoAdNativeViewCoderを生成し、サービス名、テキストショート、テキストロングの
+各プロパティにNSDictionaryオブジェクトでNSAttributedStringに設定する
+attributes引数の値を指定してください。
+renderAdにcoderを渡すことで文字列に属性を設定できます。
+
+[source,objective-c]
+----
+// [SDK] 描画情報を生成する
+AMoAdNativeViewCoder *coder = [[AMoAdNativeViewCoder alloc] init];
+NSMutableParagraphStyle *paragraphStyle = [[NSMutableParagraphStyle alloc] init];
+[paragraphStyle setMinimumLineHeight:24.0];
+[paragraphStyle setMaximumLineHeight:24.0];
+coder.serviceNameAttributes = @{ NSForegroundColorAttributeName : [UIColor yellowColor],
+                                 NSFontAttributeName : [UIFont systemFontOfSize:14.0f],
+                                 NSParagraphStyleAttributeName : paragraphStyle };
+[paragraphStyle setMinimumLineHeight:16.0];
+[paragraphStyle setMaximumLineHeight:16.0];
+coder.titleShortAttributes = @{ NSForegroundColorAttributeName : [UIColor blueColor],
+                                NSFontAttributeName : [UIFont systemFontOfSize:13.0f],
+                                NSParagraphStyleAttributeName : paragraphStyle };
+[paragraphStyle setMinimumLineHeight:14.0];
+[paragraphStyle setMaximumLineHeight:14.0];
+coder.titleLongAttributes = @{ NSForegroundColorAttributeName : [UIColor redColor],
+                               NSFontAttributeName : [UIFont systemFontOfSize:12.0f],
+                               NSParagraphStyleAttributeName : paragraphStyle };
+
+// [SDK] 広告取得描画
+[[AMoAdNativeViewManager sharedManager] renderAdWithSid:kSid
+                                                    tag:kTag
+                                                   view:self.adView
+                                                  coder:coder   // 描画情報を指定する
+                                               delegate:self];
+----
+
+=== 広告表示を更新する
+下記は広告を更新するサンプルです。
+
+.ViewController.m
+[source,objective-c]
+----
+- (IBAction)performUpdate:(id)sender {
+  [[AMoAdNativeViewManager sharedManager] updateAdWithSid:kSid tag:kTag];
+}
+----
+
+=== 広告表示をクリアする
+下記は広告をクリアするサンプルです。
+
+.ViewController.m
+[source,objective-c]
+----
+- (IBAction)performClear:(id)sender {
+  [[AMoAdNativeViewManager sharedManager] clearAdWithSid:kSid tag:kTag];
+}
+----
+
+== その他の実装について
+
+=== API
+
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdNativeView.h[AMoAd Native View API]
+
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
