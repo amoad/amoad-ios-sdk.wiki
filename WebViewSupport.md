@@ -11,10 +11,10 @@ SSLサイトをご利用の場合は担当営業まで「ダイレクトスト�
 
 ※ インフォマーカー／PR表記リンクのクリックでも外部ブラウザへ遷移します。
 
-※ SDKを使えない場合は、[こちら](../../WebView/guide.md)の方法で広告クリックをハンドリングしてください。
+※ SDKを使えない場合は、[こちら](https://esa-pages.io/p/sharing/5063/posts/1323/95be1d7348a4bcc0965a.html)の方法で広告クリックをハンドリングしてください。
 
 ## インストール
-[インストールガイド](../Install/Install.asciidoc)
+[インストールガイド](Install)
 をご参照ください。
 
 WebViewのみ利用する場合の必須インストールファイルは以下のものです。
@@ -100,8 +100,8 @@ func webView(webView: UIWebView, shouldStartLoadWithRequest request: NSURLReques
 
 ### 一覧
 
-* [AMoAdWebViewSample](../../Samples/WebView/AMoAdWebViewSample/) ... Objective-C言語で書かれたサンプルアプリ
-* [AMoAdWebViewSwiftSample](../../Samples/WebView/AMoAdWebViewSwiftSample/) ... Swift言語で書かれたサンプルアプリ
+* [AMoAdWebViewSample](https://github.com/amoad/amoad-ios-sdk/blob/master/Samples/WebView/AMoAdWebViewSample/) ... Objective-C言語で書かれたサンプルアプリ
+* [AMoAdWebViewSwiftSample](https://github.com/amoad/amoad-ios-sdk/blob/master/Samples/WebView/AMoAdWebViewSwiftSample/) ... Swift言語で書かれたサンプルアプリ
 
 ### 使い方
 #### 1 . 読込み方法を選択する
