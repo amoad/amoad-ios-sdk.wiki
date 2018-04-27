@@ -1,8 +1,9 @@
-<div>
-<img width="172" height="61" src="https://www.amoad.com/images/logo.png">
-</div>
+<img src="https://www.amoad.com/images/logo.png">
 
+# 広告 SDK
 - [AMoAd SDK for Android](https://github.com/amoad/amoad-android-sdk/wiki)
 - [AMoAd SDK for iOS](https://github.com/amoad/amoad-ios-sdk/wiki)
-- [AMoAd Cocos2d-x Module](https://github.com/amoad/amoad-cocos2dx-module/wiki)
-- [AMoAd Unity Plugin](https://github.com/amoad/amoad-unity-plugin/wiki)
+
+# WebView サポート SDK
+- [AMoAd WebViewSupport SDK for Android](https://github.com/amoad/amoad-android-webviewsupport-sdk/wiki)
+- [AMoAd WebViewSupport SDK for iOS](https://github.com/amoad/amoad-ios-webviewsupport-sdk/wiki)
