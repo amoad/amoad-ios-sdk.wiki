@@ -28,5 +28,6 @@
 
 ## その他
 - AdMob メディエーション [ [導入ガイド](https://github.com/amoad/amoad-ios-sdk/blob/master/Documents/AdMobMediation/AdMobSetup.asciidoc), [ダウンロード](https://github.com/amoad/amoad-ios-sdk/blob/master/AdMobMediation/libAMoAdGmAdapter.a) ]
-- WebViewサポート機能 [ [実装ガイド](WebViewSupport) ]
 - ログ・トレース機能 [ [設定ガイド](Logger) ]
+- [WebView サポート SDK](https://github.com/amoad/amoad-ios-webviewsupport-sdk)
+  - ( 旧 WebView サポート機能 [実装ガイド](WebViewSupport) )
