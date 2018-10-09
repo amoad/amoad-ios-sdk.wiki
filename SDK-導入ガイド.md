@@ -2,7 +2,12 @@
 iOS 8.0 以降、 Xcode 9 以降
 
 ## AMoAd SDK の追加
-Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
+CocoaPodをお使いの場合はPodfileに以下を追加してください。
+```
+pod "AMoAd"
+```
+
+手動でインストールする場合は、Project Navigator を開き、 Modules フォルダ以下のファイルをすべてドラッグ＆ドロップします。
 
 ![AMoAd SDKの追加](Images/SDK01.png)
 
