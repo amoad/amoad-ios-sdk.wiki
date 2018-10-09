@@ -2,7 +2,7 @@
 iOS 8.0 以降、 Xcode 9 以降
 
 ## AMoAd SDK の追加
-CocoaPodをお使いの場合はPodfileに以下を追加してください。
+CocoaPodsをお使いの場合はPodfileに以下を追加してください。
 ```
 pod "AMoAd"
 ```
