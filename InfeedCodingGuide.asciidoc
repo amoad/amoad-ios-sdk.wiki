@@ -11,7 +11,7 @@
 
 === 実装の流れ
 
-管理画面から取得したsidをViewController.mのkSidに設定する。
+管理画面から取得したsidをViewController.mのkSidに設定してください。
 
 ```objc
 // [SDK] 管理画面から取得したsidを入力してください
