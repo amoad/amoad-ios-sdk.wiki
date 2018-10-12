@@ -10,7 +10,7 @@
 
 === 実装の流れ
 
-管理画面から取得したsidをViewController.mのkSidに設定する。tagは複数の広告を区別するための任意文字列です。
+管理画面から取得したsidをViewController.mのkSidに設定してください。tagは複数の広告を区別するための任意文字列です。
 
 ```objc
 // [SDK] 管理画面から取得したsidを入力してください
@@ -31,7 +31,7 @@ image:Images/nativeHtmlImage2.png[
 
 == API
 
-link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdNative[AMoAd Native API]
+link:https://github.com/amoad/amoad-ios-sdk/blob/master/Modules/AMoAd.framework/Headers/AMoAdNative.h[AMoAd Native API]
 
 link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
 
