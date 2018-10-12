@@ -13,7 +13,7 @@
 
 ## インフィード広告
 - ネイティブ HTML 広告 [ [概要](NativeHtml), [実装ガイド](NativeHtmlCodingGuide) ]
-- インフィード広告 [ <!--- [概要](Infeed), --> [実装ガイド](InfeedCodingGuide) ]
+- インフィード広告 [ [概要](Infeed), [実装ガイド](InfeedCodingGuide) ]
 - スクリーン(プリロール)広告 [ [概要](PreRoll), [実装ガイド](PreRollCodingGuide) ]
 
 ## AfiO 広告
