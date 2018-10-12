@@ -12,7 +12,7 @@
 - インタースティシャル広告 [ [概要](Interstitial), [実装ガイド](InterstitialCodingGuide) ]
 
 ## インフィード広告
-- ネイティブ HTML 広告 [ [概要](NativeHtml), [実装ガイド](https://github.com/amoad/amoad-native-ios-sdk) ]
+- ネイティブ HTML 広告 [ [概要](NativeHtml), [実装ガイド](NativeHtmlCodingGuide) ]
 - インフィード広告 [ <!--- [概要](Infeed), --> [実装ガイド](https://github.com/amoad/amoad-nativelist-ios-sdk) ]
 - スクリーン(プリロール)広告 [ [概要](PreRoll), [実装ガイド](PreRollCodingGuide) ]
 
