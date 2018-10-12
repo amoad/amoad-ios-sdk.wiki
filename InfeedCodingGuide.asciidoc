@@ -20,13 +20,13 @@ static NSString *const kSid = @"62056d310111552c00000000000000000000000000000000
 
 == API
 
-link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdInfeed.h[AMoAd Infeed API]
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAd.framework/Headers/AMoAdInfeed.h[AMoAd Infeed API]
 
-link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdList.h[AMoAd List API]
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAd.framework/Headers/AMoAdList.h[AMoAd List API]
 
-link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdItem.h[AMoAd Item API]
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAd.framework/Headers/AMoAdItem.h[AMoAd Item API]
 
-link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAd.framework/Headers/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
 
 == Project Settings
 
