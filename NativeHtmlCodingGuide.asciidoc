@@ -33,7 +33,7 @@ image:Images/nativeHtmlImage2.png[
 
 link:https://github.com/amoad/amoad-ios-sdk/blob/master/Modules/AMoAd.framework/Headers/AMoAdNative.h[AMoAd Native API]
 
-link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAd.framework/Headers/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
 
 
 == Project Settings
