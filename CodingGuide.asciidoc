@@ -402,6 +402,6 @@ TIP: 各画面で同じ固有IDの広告を生成して追加することで広�
 
 === API
 
-link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdView.h[AMoAd View API]
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAd.framework/Headers/AMoAdView.h[AMoAd View API]
 
-link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAd.framework/Headers/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
