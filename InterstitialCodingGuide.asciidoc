@@ -204,6 +204,6 @@ static NSString *const kSid = @"62056d310111552c00000000000000000000000000000000
 
 === API
 
-link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdInterstitial.h[AMoAd Interstitial API]
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAd.framework/Headers/AMoAdInterstitial.h[AMoAd Interstitial API]
 
-link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
+link:https://github.com/amoad/amoad-ios-sdk/tree/master/Modules/AMoAd.framework/Headers/AMoAdLogger.h[AMoAd Logger API] (link:Logger[ロギング・トレース機能について])
