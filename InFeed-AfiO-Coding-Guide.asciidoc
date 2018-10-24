@@ -126,8 +126,7 @@ image:Images/afio_callback_status.png["Delegate Status", width=90%]
 class ViewController: UIViewController, AMoAdNativeVideoAppDelegate {
 
 override func viewDidLoad() {
-    super.viewDidLoad()
-
+    // ...
     // タグを指定しAMoAdNativeMainVideoViewのインスタンスを取得
     guard let videoView = self.adView.viewWithTag(7) as? AMoAdNativeMainVideoView else { return }
     videoView.delegate = self
