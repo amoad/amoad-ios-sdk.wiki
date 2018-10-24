@@ -120,6 +120,35 @@ image:Images/afio_callback_status.png["Delegate Status", width=90%]
 広告取得後、広告ViewからAMoAdNativeMainVideoViewのインスタンスを取得してください。 +
 取得したインスタンスに delegate を設定すると、イベントの通知を受けることができます。
 
+==== Objective-C での実装例
+[source,objective-c]
+----
+@interface ViewController () <AMoAdNativeVideoAppDelegate> // プロトコルを実装する
+@end
+
+@implementation ViewController
+
+- (void)viewDidLoad {
+    // ...
+    // タグを指定しAMoAdNativeMainVideoViewのインスタンスを取得
+    AMoAdNativeMainVideoView *videoView = [self.adView viewWithTag:7];
+    videoView.delegate = self;
+}
+
+- (void)amoadNativeVideoDidComplete:(UIView *)amoadNativeMainVideoView {
+    // 動画の再生を開始した
+}
+
+- (void)amoadNativeVideoDidFailToPlay:(UIView *)amoadNativeMainVideoView {
+    // 動画を最後まで再生完了した
+}
+
+- (void)amoadNativeVideoDidStart:(UIView *)amoadNativeMainVideoView {
+    // 動画の再生に失敗した
+}
+@end
+----
+
 ==== Swift での実装例
 [source,swift]
 ----
