@@ -115,6 +115,38 @@ image:Images/afio_callback_timing.png["Delegate Timing", width=60%]
 
 image:Images/afio_callback_status.png["Delegate Status", width=90%]
 
+=== 広告動画デリゲートを設定する
+
+広告取得後、広告ViewからAMoAdNativeMainVideoViewのインスタンスを取得してください。 +
+取得したインスタンスに delegate を設定すると、イベントの通知を受けることができます。
+
+==== Swift での実装例
+[source,swift]
+----
+class ViewController: UIViewController, AMoAdNativeVideoAppDelegate {
+
+override func viewDidLoad() {
+    super.viewDidLoad()
+
+    // タグを指定しAMoAdNativeMainVideoViewのインスタンスを取得
+    guard let videoView = self.adView.viewWithTag(7) as? AMoAdNativeMainVideoView else { return }
+    videoView.delegate = self
+}
+
+func amoadNativeVideoDidStart(_ amoadNativeMainVideoView: UIView!) {
+    // 動画の再生を開始した
+}
+    
+func amoadNativeVideoDidComplete(_ amoadNativeMainVideoView: UIView!) {
+    // 動画を最後まで再生完了した
+}
+    
+func amoadNativeVideoDidFailToPlay(_ amoadNativeMainVideoView: UIView!) {
+    // 動画の再生に失敗した
+}
+}
+----
+
 === 広告のタップ回数を設定する
 
 広告のタップ回数（ダブルクリックの場合は「2」）を指定できます。
