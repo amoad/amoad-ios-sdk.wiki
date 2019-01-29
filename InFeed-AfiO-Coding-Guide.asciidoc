@@ -49,6 +49,8 @@ Interface Builderを使用して、下記表を参考にレイアウトを作成
 |サービス名 |UILabel |5
 |リンク |UIButton、UIImageView、UILabelなど、
 UIViewのサブクラス |6
+|インフォメーションマーク |UIButton、UIImageView、UILabelなど、
+UIViewのサブクラス（20x20以上のサイズが必要です。適切に表示されるよう調整してください） |8
 |===
 
 ==== レイアウト作成サンプル
