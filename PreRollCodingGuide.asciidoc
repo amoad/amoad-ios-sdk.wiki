@@ -22,7 +22,7 @@
 
 . 広告を画面に表示する。 +
 [source,objective-c]
-[AMoAdNativePreRoll renderAdWithSid:kSid tag:kTag view:self.view analytics:analytics completion:nil];
+[AMoAdNativePreRoll renderAdWithSid:kSid tag:kTag view:self.view analytics:analytics isFullscreenClickable:NO completion:nil];
 
 === 実装例
 
@@ -61,7 +61,7 @@ static NSString *const kTag = @"UserPreRollAd";
   self.view.hidden = YES; // 広告取得成功まで非表示にする（推奨）
 
   // [SDK] プリロール広告を描画する
-  [AMoAdNativePreRoll renderAdWithSid:kSid tag:kTag view:self.view analytics:analytics completion:^(NSString *sid, NSString *tag, UIView *view, AMoAdResult state) {
+  [AMoAdNativePreRoll renderAdWithSid:kSid tag:kTag view:self.view analytics:analytics isFullscreenClickable:NO completion:^(NSString *sid, NSString *tag, UIView *view, AMoAdResult state) {
     switch (state) {
       case AMoAdResultSuccess:
         self.view.hidden = NO;  // 広告取得成功後、表示する（推奨）
@@ -129,6 +129,7 @@ static NSString *const kTag = @"UserPreRollAd";
 |tag |NSString 2+|同じsidを複数のViwで使用する場合,一意に管理する為に使用する
 |containerView |UIView 2+|広告を乗せるビュー
 |analytics |AMoAdAnalytics 2+|広告分析用データ
+|isFullscreenClickable | BOOL 2+|全画面クリックを可能とするかどうか
 |completion |^(NSString *sid, NSString *tag, UIView *view, AMoAdResult state)  2+|コールバック
 |===
 
