@@ -16,10 +16,10 @@ Target の General > Deployment Info > Device Orientation で下記を選択し�
 ## 広告を表示する
 初めに、 AMoAdInterstitialVideo クラスのインスタンスを取得します。
 
-```objective-c
-@property (nonatomic) AMoAdInterstitialVideo *amoadInterstitialVideo;
+```swift
+var afioInterstitial: AMoAdInterstitialVideo!
 ...
-self.amoadInterstitialVideo = [AMoAdInterstitialVideo sharedInstanceWithSid:sid tag:tag];
+self.afioInterstitial = AMoAdInterstitialVideo.shared(sid: self.sid, tag: self.tag)
 ```
 
 | 変数名 | 型 | 説明 |
@@ -31,48 +31,47 @@ self.amoadInterstitialVideo = [AMoAdInterstitialVideo sharedInstanceWithSid:sid 
 取得したインスタンスを使用して、広告をロードします。
 
 ```objective-c
-[self.amoadInterstitialVideo load];
+self.afioInterstitial.load()
 ```
 
 広告のロードが完了したことを確認し、広告を表示します。
 
-```objective-c
-if (self.amoadInterstitialVideo.isLoaded) {
-  [self.amoadInterstitialVideo show];
-}
+```swift
+guard self.afioInterstitial.isLoaded else { return }
+self.afioInterstitial.show()
 ```
 
 ## 通知を受ける
 取得したインスタンスに delegate を設定すると、イベントの通知を受けることができます。
 
 ```objective-c
-- (void)amoadInterstitialVideo:(AMoAdInterstitialVideo *)amoadInterstitialVideo didLoadAd:(AMoAdResult)result {
-    // 広告のロードが完了した
-}
-
-- (void)amoadInterstitialVideoDidStart:(AMoAdInterstitialVideo *)amoadInterstitialVideo {
-    // 動画の再生を開始した
-}
-
-- (void)amoadInterstitialVideoDidComplete:(AMoAdInterstitialVideo *)amoadInterstitialVideo {
-    // 動画を最後まで再生完了した
-}
-
-- (void)amoadInterstitialVideoDidFailToPlay:(AMoAdInterstitialVideo *)amoadInterstitialVideo {
-    // 動画の再生に失敗した
-}
-
-- (void)amoadInterstitialVideoDidShow:(AMoAdInterstitialVideo *)amoadInterstitialVideo {
-    // 広告を表示した
-}
-
-- (void)amoadInterstitialVideoWillDismiss:(AMoAdInterstitialVideo *)amoadInterstitialVideo {
-    // 広告を閉じた
-}
-
-- (void)amoadInterstitialVideoDidClickAd:(AMoAdInterstitialVideo *)amoadInterstitialVideo {
-    // 広告がクリックされた
-}
+func amoadInterstitialVideoDidLoadAd(amoadInterstitialVideo: AMoAdInterstitialVideo, result: AMoAdResult) {
+    // 広告の取得が完了しました
+  }
+  
+  func amoadInterstitialVideoDidStart(amoadInterstitialVideo: AMoAdInterstitialVideo) {
+    // 動画の再生を開始しました
+  }
+  
+  func amoadInterstitialVideoDidComplete(amoadInterstitialVideo: AMoAdInterstitialVideo) {
+    // 動画の再生が完了しました
+  }
+  
+  func amoadInterstitialVideoDidFailToPlay(amoadInterstitialVideo: AMoAdInterstitialVideo) {
+    // 動画の再生に失敗しました
+  }
+  
+  func amoadInterstitialVideoDidShow(amoadInterstitialVideo: AMoAdInterstitialVideo) {
+    // 広告を表示しました
+  }
+  
+  func amoadInterstitialVideoWillDismiss(amoadInterstitialVideo: AMoAdInterstitialVideo) {
+    // 広告を閉じました
+  }
+  
+  func amoadInterstitialVideoDidClickAd(amoadInterstitialVideo: AMoAdInterstitialVideo) {
+    // 広告をクリックしました
+  }
 ```
 
 ## オプション設定
@@ -82,61 +81,5 @@ if (self.amoadInterstitialVideo.isLoaded) {
 初期設定は、広告を閉じることを許可します。
 
 ```objective-c
-self.amoadInterstitialVideo.cancellable = YES;
-```
-
-## Swift での実装例
-
-AMoAdInterstitialVideo クラスのインスタンスを取得します。
-
-```swift
-private var amoadInterstitialVideo: AMoAdInterstitialVideo!
-...
-self.amoadInterstitialVideo = AMoAdInterstitialVideo.sharedInstance(withSid: sid, tag: tag)
-```
-
-取得したインスタンスを使用して、広告をロードします。
-
-```swift
-self.amoadInterstitialVideo.load()
-```
-
-広告のロードが完了したことを確認し、広告を表示します。
-
-```swift
-if self.amoadInterstitialVideo.isLoaded {
-  self.amoadInterstitialVideo.show()
-}
-```
-
-取得したインスタンスに delegate を設定して、イベントの通知を受けます。
-
-```swift
-func amoadInterstitialVideo(_ amoadInterstitialVideo: AMoAdInterstitialVideo!, didLoadAd result: AMoAdResult) {
-    // 広告のロードが完了した
-}
-func amoadInterstitialVideoDidStart(_ amoadInterstitialVideo: AMoAdInterstitialVideo!) {
-    // 動画の再生を開始した
-}
-func amoadInterstitialVideoDidComplete(_ amoadInterstitialVideo: AMoAdInterstitialVideo!) {
-    // 動画を最後まで再生完了した
-}
-func amoadInterstitialVideoDidFailToPlay(_ amoadInterstitialVideo: AMoAdInterstitialVideo!) {
-    // 動画の再生に失敗した
-}
-func amoadInterstitialVideoDidShow(_ amoadInterstitialVideo: AMoAdInterstitialVideo!) {
-    // 広告を表示した
-}
-func amoadInterstitialVideoWillDismiss(_ amoadInterstitialVideo: AMoAdInterstitialVideo!) {
-    // 広告を閉じた
-}
-func amoadInterstitialVideoDidClickAd(_ amoadInterstitialVideo: AMoAdInterstitialVideo!) {
-    // 広告がクリックされた
-}
-```
-
-動画の再生中に、ユーザが × ボタンをタップして広告を閉じることを許可するかを設定します。
-
-```swift
-self.amoadInterstitialVideo.isCancellable = true
+self.afioInterstitial.isCancellable = true
 ```

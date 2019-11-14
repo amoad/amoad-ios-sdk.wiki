@@ -134,8 +134,6 @@ class ViewController: UIViewController {
 
 TIP: AMoAdViewDelegateを明示的にインプリメントするとエラーが発生します
 
-TIP: Bridging Headerの設定は link:https://github.com/amoad/amoad-ios-sdk/wiki/InstallSwift[SDK導入ガイド（Swiftの場合の追記）] を参照ください
-
 == ローテーションの開始・停止
 本SDKは、管理画面の「自動更新間隔」で指定された間隔で自動的に広告をローテーション表示します。ローテーションさせたくない場合やAdMob広告ネットワークメディエーション等の外部機能でAMoAd SDKを制御する際は、管理画面の「自動更新間隔」に「0」を設定してください。
 
