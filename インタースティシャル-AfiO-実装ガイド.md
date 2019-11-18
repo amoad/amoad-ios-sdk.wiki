@@ -30,7 +30,7 @@ self.afioInterstitial = AMoAdInterstitialVideo.shared(sid: self.sid, tag: self.t
 
 取得したインスタンスを使用して、広告をロードします。
 
-```objective-c
+```swift
 self.afioInterstitial.load()
 ```
 
@@ -44,7 +44,7 @@ self.afioInterstitial.show()
 ## 通知を受ける
 取得したインスタンスに delegate を設定すると、イベントの通知を受けることができます。
 
-```objective-c
+```swift
 func amoadInterstitialVideoDidLoadAd(amoadInterstitialVideo: AMoAdInterstitialVideo, result: AMoAdResult) {
     // 広告の取得が完了しました
   }
@@ -80,6 +80,6 @@ func amoadInterstitialVideoDidLoadAd(amoadInterstitialVideo: AMoAdInterstitialVi
 動画の再生中に、ユーザが × ボタンをタップして広告を閉じることを許可するかを設定します。
 初期設定は、広告を閉じることを許可します。
 
-```objective-c
+```swift
 self.afioInterstitial.isCancellable = true
 ```
