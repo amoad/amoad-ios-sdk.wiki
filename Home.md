@@ -1,7 +1,3 @@
-<div>
-<img width="172" height="61" src="https://www.amoad.com/images/logo.png">
-</div>
-
 # AMoAd SDK for iOS
 
 ## 事前準備
