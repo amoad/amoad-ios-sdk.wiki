@@ -34,6 +34,55 @@ AdNetworkIDを追加しなかった場合、コンバージョン計測ができ
 ### 設定例
 <img src='Images/infoplist.png'>
 
+### SKAdNetwork計測導入方法
+- SKAdNetwork計測を行う場合,AMoAdSDKバージョンをv6.1.12以上に設定してください。
+
+#### Info.plistにAMoAdのネットワークIDを追加
+SKAdNetworkIdentifierにAMoAdのネットワークIDである「866k9ut3g3.skadnetwork」を追加してください。
+
+- コードで追加する場合
+```
+<key>SKAdNetworkItems</key>
+<array>
+  <dict>
+    <key>SKAdNetworkIdentifier</key>
+    <string>866k9ut3g3.skadnetwork</string>
+  </dict>
+</array>
+```
+
+- xcodeで追加する場合
+<img width="800" alt="スクリーンショット 2022-12-19 16.49.10.png (15.2 kB)" src="https://amoad-esa.s3-ap-northeast-1.amazonaws.com/uploads/production/attachments/5063/2022/12/19/129219/fe861182-fd4f-41cf-b6d7-327f7608b8bf.png">
+
+
+#### Source App Idの設定
+
+- アプリ起動時または広告リクエスト前の任意のタイミングでSource App Idを設定する
+    - AMoAdSKAdSettingクラスのsetSourceAppIdから設定する。
+
+※SourceAppIdを設定した場合でも、SKAdNetwork計測を行っていない枠の配信は可能です。<br/>
+なのでアプリ内で一つでもSKAdNetwork計測を行う広告枠が存在する場合SourceAppIdの設定をお願いします。
+
+
+```swift
+import UIKit
+import AMoAd
+
+@UIApplicationMain
+class AppDelegate: UIResponder, UIApplicationDelegate, UISplitViewControllerDelegate {
+  
+  ~~~ 
+  
+  func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
+    AMoAdSKAdSetting.shared.setSourceAppId(sourceAppId: "Appstoreに公開されているAPP ID")
+    return true
+  }
+  
+  ~~~
+}
+```
+
+
 ## 補足情報
 
 本SDKはSwiftで作成されています。Objective-Cへのインポートに関してはサポート担当までご連絡ください。
