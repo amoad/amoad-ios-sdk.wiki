@@ -34,10 +34,10 @@ AdNetworkIDを追加しなかった場合、コンバージョン計測ができ
 ### 設定例
 <img src='Images/infoplist.png'>
 
-### SKAdNetwork計測導入方法
+## SKAdNetwork計測導入方法
 - SKAdNetwork計測を行う場合,AMoAdSDKバージョンをv6.1.12以上に設定してください。
 
-#### Info.plistにAMoAdのネットワークIDを追加
+### Info.plistにAMoAdのネットワークIDを追加
 SKAdNetworkIdentifierにAMoAdのネットワークIDである「866k9ut3g3.skadnetwork」を追加してください。
 
 - コードで追加する場合
@@ -55,7 +55,7 @@ SKAdNetworkIdentifierにAMoAdのネットワークIDである「866k9ut3g3.skadn
 <img width="800" alt="スクリーンショット 2022-12-19 16.49.10.png (15.2 kB)" src="https://amoad-esa.s3-ap-northeast-1.amazonaws.com/uploads/production/attachments/5063/2022/12/19/129219/fe861182-fd4f-41cf-b6d7-327f7608b8bf.png">
 
 
-#### Source App Idの設定
+### Source App Idの設定
 
 - アプリ起動時または広告リクエスト前の任意のタイミングでSource App Idを設定する
     - AMoAdSKAdSettingクラスのsetSourceAppIdから設定する。
