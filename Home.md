@@ -12,9 +12,10 @@
 - インフィード広告 [ [概要](Infeed), [実装ガイド](InfeedCodingGuide) ]
 - スクリーン(プリロール)広告 [ [概要](PreRoll), [実装ガイド](PreRollCodingGuide) ]
 
-## AfiO 広告
+## 動画広告
 - インフィード AfiO 広告 [ [実装ガイド](InFeed-AfiO-Coding-Guide) ]
 - インタースティシャル AfiO 広告 [ [実装ガイド](インタースティシャル-AfiO-実装ガイド) ]
+- フルスクリーン動画広告
 
 ## 旧ネイティブ広告
 ネイティブHTML広告、インフィード広告の利用をご検討ください。
