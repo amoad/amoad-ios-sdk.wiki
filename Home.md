@@ -21,7 +21,6 @@
 ネイティブHTML広告、インフィード広告の利用をご検討ください。
 
 - ネイティブ App [ [概要](NativeApp), [実装ガイド](NativeAppCodingGuide) ]
-- リストビュー [ [概要](ListView), [実装ガイド](ListView) ]
 
 ## その他
 - MAX メディエーション [ [導入ガイド](https://github.com/amoad/amoad-ios-max-adapter/wiki) ]
