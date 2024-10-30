@@ -2,10 +2,15 @@
 iOS 11.0 以降、 Xcode 14.0 以降
 
 ## AMoAd SDK の追加
-CocoaPodsをお使いの場合、Podfileに以下を追加してください。
+
+- CocoaPodsをお使いの場合、Podfileに以下を追加してください。
 ```
 pod "AMoAd"
 ```
+
+- `Link Binary With Libraries`にAMoAd.xcframeworkを追加してください。
+
+<img width="1037" alt="スクリーンショット 2024-10-29 18 28 52" src="https://github.com/user-attachments/assets/8fdfc9be-1218-4500-996e-8f0c09c35cea">
 
 
 
