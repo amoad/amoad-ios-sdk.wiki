@@ -14,7 +14,7 @@ pod "AMoAd"
 **※ Xcode16以上をお使いの場合、AMoAdSDK v6.2.1以上のバージョンをお使いください。**
 <img width="1037" alt="スクリーンショット 2024-10-29 18 28 52" src="https://github.com/user-attachments/assets/8fdfc9be-1218-4500-996e-8f0c09c35cea">
 
-### AMoAd SDK v6.2.0以上をお使いの場合
+### AMoAd SDK v6.2.1以上をお使いの場合
 
 - `Link Binary With Libraries`に`OMSDK_Cyberagentcojp3.xcframework`を追加してください。
 - `Frameworks, Libraries, and Embedded Content`から`OMSDK_Cyberagentcojp3.xcframework`のEmbedをEmbed ＆ Signに変更してください。
