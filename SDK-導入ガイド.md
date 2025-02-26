@@ -21,6 +21,11 @@ pod "AMoAd"
 
 ![スクリーンショット 2025-02-12 10 40 08](https://github.com/user-attachments/assets/e7534522-2a86-4257-9691-df35aee49fb9)
 
+※ v6.2.3以下のバージョンですと、OMSDK_Cyberagentcojp3.xcframeworkにbitcodeが含まれますの以下のコマンドを実行してください。
+
+```sh
+$ xcrun bitcode_strip -r OMSDK_Cyberagentcojp3.framework/OMSDK_Cyberagentcojp3 -o OMSDK_Cyberagentcojp3.framework/OMSDK_Cyberagentcojp3
+```
 
 ## Info.plistの編集
 
