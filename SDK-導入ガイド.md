@@ -4,7 +4,40 @@ iOS 11.0 以降、 Xcode 14.0 以降
 
 ## AMoAd SDK の追加
 
-- CocoaPodsをお使いの場合、Podfileに以下を追加してください。
+AMoAd SDK は Swift Package Manager または CocoaPods で導入できます。
+
+**※ Swift Package Manager と CocoaPods を同一アプリで併用しないでください。** 同じライブラリが二重にリンクされ、ビルドに失敗します。
+
+### Swift Package Manager をお使いの場合
+
+Swift Package Manager は AMoAd SDK v6.3.0 以上で対応しています。
+
+1. Xcode のメニューから **File > Add Package Dependencies...** を選択してください。
+2. 検索欄に以下の URL を入力してください。
+```
+https://github.com/amoad/amoad-ios-sdk
+```
+3. Dependency Rule は「Up to Next Major Version」を選択し、`6.3.0` 以上を指定してください。
+4. プロダクト **AMoAd** をアプリのターゲットに追加してください。
+
+`OMSDK_Cyberagentcojp3.xcframework` は依存として自動的にリンク・埋め込みされるため、以下の CocoaPods 向けの `Link Binary With Libraries` や Embed の設定は不要です。
+
+`Package.swift` で依存を管理している場合は以下のように指定してください。
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/amoad/amoad-ios-sdk", from: "6.3.0")
+],
+targets: [
+    .target(name: "MyApp", dependencies: [
+        .product(name: "AMoAd", package: "amoad-ios-sdk")
+    ])
+]
+```
+
+### CocoaPods をお使いの場合
+
+- Podfileに以下を追加してください。
 ```
 pod "AMoAd"
 ```
@@ -14,7 +47,7 @@ pod "AMoAd"
 **※ Xcode16以上をお使いの場合、AMoAdSDK v6.2.1以上のバージョンをお使いください。**
 <img width="1037" alt="スクリーンショット 2024-10-29 18 28 52" src="https://github.com/user-attachments/assets/8fdfc9be-1218-4500-996e-8f0c09c35cea">
 
-### AMoAd SDK v6.2.1以上をお使いの場合
+#### AMoAd SDK v6.2.1以上をお使いの場合
 
 - `Link Binary With Libraries`に`OMSDK_Cyberagentcojp3.xcframework`を追加してください。
 - `Frameworks, Libraries, and Embedded Content`から`OMSDK_Cyberagentcojp3.xcframework`のEmbedをEmbed ＆ Signに変更してください。
